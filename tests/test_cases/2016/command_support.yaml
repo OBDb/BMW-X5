@@ -172,6 +172,7 @@ unsupported_commands_by_ecu:
   - 6F1.607.22DFA0
   - 6F1.607.22E5C7
   - 6F1.607.22E5CE
+  - 6F1.612.22480B|e=12,fc=1:X5_PEDAL_POS
   - 6F1.619.22DB32
   - 6F1.619.22DFE7
   - 6F1.61A.22DE00
