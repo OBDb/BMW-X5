@@ -6,35 +6,25 @@ test_cases:
     607F1100762DD690000
     607F1210000FFFFFFFF
 - expected_values:
-    X5_HVBAT_C: 5.98
+    X5_HVBAT_C: 17.75
   response: |-
     607F1100762DD690000
-    607F1210256FFFFFFFF
+    607F12106EFFFFFFFFF
 - expected_values:
-    X5_HVBAT_C: 32.16
-  response: |-
-    607F1100762DD690000
-    607F1210C90FFFFFFFF
-- expected_values:
-    X5_HVBAT_C: -86.6
+    X5_HVBAT_C: -108.71
   response: |-
     607F1100762DD69FFFF
-    607F121DE2CFFFFFFFF
+    607F121D589FFFFFFFF
 - expected_values:
     X5_HVBAT_C: -40.75
   response: |-
     607F1100762DD69FFFF
     607F121F015FFFFFFFF
 - expected_values:
-    X5_HVBAT_C: -18.09
+    X5_HVBAT_C: -0.03
   response: |-
     607F1100762DD69FFFF
-    607F121F8EFFFFFFFFF
-- expected_values:
-    X5_HVBAT_C: -0.41
-  response: |-
-    607F1100762DD69FFFF
-    607F121FFD7FFFFFFFF
+    607F121FFFDFFFFFFFF
 - expected_values:
     X5_HVBAT_C: -7.6
   response: |-
