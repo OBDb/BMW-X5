@@ -7,12 +7,6 @@ test_cases:
     618F1100762DA2A0000
     618F1210000FFFFFFFF
 - expected_values:
-    X5_TQ_CNVRT_RPM: 747
-    X5_TRANS_SHAFT_RPM: 0
-  response: |-
-    618F1100762DA2A02EB
-    618F1210000FFFFFFFF
-- expected_values:
     X5_TQ_CNVRT_RPM: 1409
     X5_TRANS_SHAFT_RPM: 830
   response: |-
@@ -24,3 +18,9 @@ test_cases:
   response: |-
     618F1100762DA2A0755
     618F1210B73FFFFFFFF
+- expected_values:
+    X5_TQ_CNVRT_RPM: -1
+    X5_TRANS_SHAFT_RPM: 0
+  response: |-
+    618F1100762DA2AFFFF
+    618F1210000FFFFFFFF
