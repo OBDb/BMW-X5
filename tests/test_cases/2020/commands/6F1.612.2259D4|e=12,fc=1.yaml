@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     X5_IAT_PRE_THROTTLE: 54
   response: 612F1056259D43680
+- expected_values:
+    X5_IAT_PRE_THROTTLE: 54.60938
+  response: 612F1056259D4369A
+- expected_values:
+    X5_IAT_PRE_THROTTLE: 54.70312
+  response: 612F1056259D4369E
+- expected_values:
+    X5_IAT_PRE_THROTTLE: 54.79688
+  response: 612F1056259D436A2
+- expected_values:
+    X5_IAT_PRE_THROTTLE: 54.89062
+  response: 612F1056259D436A6
+- expected_values:
+    X5_IAT_PRE_THROTTLE: 55.00781
+  response: 612F1056259D436AB
+- expected_values:
+    X5_IAT_PRE_THROTTLE: 55.19531
+  response: 612F1056259D436B3

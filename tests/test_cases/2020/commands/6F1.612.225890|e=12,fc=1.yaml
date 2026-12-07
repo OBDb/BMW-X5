@@ -7,6 +7,18 @@ test_cases:
     X5_COOLANT_OUTLET: 60.75
   response: 612F10462589091
 - expected_values:
+    X5_COOLANT_OUTLET: 61.5
+  response: 612F10462589092
+- expected_values:
+    X5_COOLANT_OUTLET: 62.25
+  response: 612F10462589093
+- expected_values:
+    X5_COOLANT_OUTLET: 63
+  response: 612F10462589094
+- expected_values:
+    X5_COOLANT_OUTLET: 63.75
+  response: 612F10462589095
+- expected_values:
     X5_COOLANT_OUTLET: 64.5
   response: 612F10462589096
 - expected_values:

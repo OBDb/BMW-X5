@@ -7,6 +7,21 @@ test_cases:
     X5_COOLANT_FILT: 100.35
   response: 612F105624A210E97
 - expected_values:
+    X5_COOLANT_FILT: 100.55
+  response: 612F105624A210E99
+- expected_values:
+    X5_COOLANT_FILT: 100.85
+  response: 612F105624A210E9C
+- expected_values:
+    X5_COOLANT_FILT: 100.95
+  response: 612F105624A210E9D
+- expected_values:
+    X5_COOLANT_FILT: 101.05
+  response: 612F105624A210E9E
+- expected_values:
+    X5_COOLANT_FILT: 101.15
+  response: 612F105624A210E9F
+- expected_values:
     X5_COOLANT_FILT: 101.25
   response: 612F105624A210EA0
 - expected_values:

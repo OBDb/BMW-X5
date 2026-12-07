@@ -1,6 +1,12 @@
 command_id: 6F1.612.224201|e=12,fc=1
 test_cases:
 - expected_values:
+    X5_BARO: 99.82422
+  response: 612F10562420163D3
+- expected_values:
+    X5_BARO: 99.82812
+  response: 612F10562420163D4
+- expected_values:
     X5_BARO: 99.83594
   response: 612F10562420163D6
 - expected_values:
@@ -12,3 +18,6 @@ test_cases:
 - expected_values:
     X5_BARO: 99.84766
   response: 612F10562420163D9
+- expected_values:
+    X5_BARO: 99.85547
+  response: 612F10562420163DB
