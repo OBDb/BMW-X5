@@ -1,29 +1,11 @@
 command_id: 6F1.612.224A21|e=12,fc=1
 test_cases:
 - expected_values:
-    X5_COOLANT_FILT: 99.45
-  response: 612F105624A210E8E
+    X5_COOLANT_FILT: 63.05
+  response: 612F105624A210D22
 - expected_values:
-    X5_COOLANT_FILT: 100.35
-  response: 612F105624A210E97
+    X5_COOLANT_FILT: 110.55
+  response: 612F105624A210EFD
 - expected_values:
-    X5_COOLANT_FILT: 100.55
-  response: 612F105624A210E99
-- expected_values:
-    X5_COOLANT_FILT: 100.85
-  response: 612F105624A210E9C
-- expected_values:
-    X5_COOLANT_FILT: 100.95
-  response: 612F105624A210E9D
-- expected_values:
-    X5_COOLANT_FILT: 101.05
-  response: 612F105624A210E9E
-- expected_values:
-    X5_COOLANT_FILT: 101.15
-  response: 612F105624A210E9F
-- expected_values:
-    X5_COOLANT_FILT: 101.25
-  response: 612F105624A210EA0
-- expected_values:
-    X5_COOLANT_FILT: 104.65
-  response: 612F105624A210EC2
+    X5_COOLANT_FILT: 111.65
+  response: 612F105624A210F08

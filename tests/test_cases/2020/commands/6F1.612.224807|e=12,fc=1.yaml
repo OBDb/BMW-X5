@@ -4,5 +4,29 @@ test_cases:
     X5_RPM: 0
   response: 612F1056248070000
 - expected_values:
+    X5_RPM: 665
+  response: 612F1056248070532
+- expected_values:
+    X5_RPM: 671
+  response: 612F105624807053E
+- expected_values:
+    X5_RPM: 678
+  response: 612F105624807054C
+- expected_values:
+    X5_RPM: 680
+  response: 612F1056248070550
+- expected_values:
+    X5_RPM: 683
+  response: 612F1056248070556
+- expected_values:
+    X5_RPM: 683.5
+  response: 612F1056248070557
+- expected_values:
     X5_RPM: 700
   response: 612F1056248070578
+- expected_values:
+    X5_RPM: 703.5
+  response: 612F105624807057F
+- expected_values:
+    X5_RPM: 1210
+  response: 612F1056248070974
