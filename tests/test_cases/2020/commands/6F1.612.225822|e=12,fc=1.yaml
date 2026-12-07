@@ -1,20 +1,8 @@
 command_id: 6F1.612.225822|e=12,fc=1
 test_cases:
 - expected_values:
-    X5_OIL_TEMP_V2: 97
-  response: 612F1046258229D
-- expected_values:
-    X5_OIL_TEMP_V2: 98
-  response: 612F1046258229E
-- expected_values:
-    X5_OIL_TEMP_V2: 99
-  response: 612F1046258229F
-- expected_values:
-    X5_OIL_TEMP_V2: 103
-  response: 612F104625822A3
-- expected_values:
-    X5_OIL_TEMP_V2: 107
-  response: 612F104625822A7
+    X5_OIL_TEMP_V2: 60
+  response: 612F10462582278
 - expected_values:
     X5_OIL_TEMP_V2: 108
   response: 612F104625822A8
