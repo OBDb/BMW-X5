@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     X5_OIL_TEMP_V2: 103
   response: 612F104625822A3
+- expected_values:
+    X5_OIL_TEMP_V2: 107
+  response: 612F104625822A7
+- expected_values:
+    X5_OIL_TEMP_V2: 108
+  response: 612F104625822A8
