@@ -90,7 +90,7 @@
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4807"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2025 },
   "signals": [
-    {"id": "X5_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
+    {"id": "X5_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480B"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2025 },
   "signals": [
