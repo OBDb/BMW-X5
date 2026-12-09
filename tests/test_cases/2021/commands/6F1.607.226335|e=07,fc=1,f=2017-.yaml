@@ -15,3 +15,8 @@ test_cases:
   response: |-
     607F110076263350000
     607F121005FFFFFFFFF
+- expected_values:
+    X5_HVBAT_SOH: 96
+  response: |-
+    607F110076263350000
+    607F1210060FFFFFFFF
