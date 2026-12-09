@@ -32,12 +32,12 @@ test_cases:
     629F1230364646464
 - expected_values:
     X5_FL_SPD: 0.14
-    X5_FR_SPD: 0.15
+    X5_FR_SPD: 0.14
     X5_RL_SPD: 0.15
     X5_RR_SPD: 0.15
   response: |-
     629F1101662DBE4000E
-    629F121000F000F000F
+    629F121000E000F000F
     629F122000000000000
     629F1230064646464
 - expected_values:
