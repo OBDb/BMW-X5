@@ -1,0 +1,22 @@
+command_id: 6F1.618.22DA23|e=18,fc=1,f=2011-;-2006
+test_cases:
+- expected_values:
+    X5_ODO_LOWRES: 310040
+  response: |-
+    618F1100762DA230000
+    618F1219763FFFFFFFF
+- expected_values:
+    X5_ODO_LOWRES: 310776
+  response: |-
+    618F1100762DA230000
+    618F12197BFFFFFFFFF
+- expected_values:
+    X5_ODO_LOWRES: 310784
+  response: |-
+    618F1100762DA230000
+    618F12197C0FFFFFFFF
+- expected_values:
+    X5_ODO_LOWRES: 324632
+  response: |-
+    618F1100762DA230000
+    618F1219E83FFFFFFFF
