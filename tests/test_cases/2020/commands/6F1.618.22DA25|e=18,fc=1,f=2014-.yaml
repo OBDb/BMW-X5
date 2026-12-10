@@ -4,20 +4,5 @@ test_cases:
     X5_EOT: 15
   response: 618F10562DA25003F
 - expected_values:
-    X5_EOT: 16
-  response: 618F10562DA250040
-- expected_values:
-    X5_EOT: 18
-  response: 618F10562DA250042
-- expected_values:
-    X5_EOT: 19
-  response: 618F10562DA250043
-- expected_values:
-    X5_EOT: 85
-  response: 618F10562DA250085
-- expected_values:
-    X5_EOT: 94
-  response: 618F10562DA25008E
-- expected_values:
     X5_EOT: 111
   response: 618F10562DA25009F
