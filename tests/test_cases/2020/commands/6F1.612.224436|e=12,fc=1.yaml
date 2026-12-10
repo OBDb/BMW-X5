@@ -1,8 +1,8 @@
 command_id: 6F1.612.224436|e=12,fc=1
 test_cases:
 - expected_values:
-    X5_4436: 2953
-  response: 612F1056244360B89
+    X5_4436: 987
+  response: 612F10562443603DB
 - expected_values:
     X5_4436: 4599
   response: 612F10562443611F7
