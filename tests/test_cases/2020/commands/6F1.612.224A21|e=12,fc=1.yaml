@@ -1,8 +1,8 @@
 command_id: 6F1.612.224A21|e=12,fc=1
 test_cases:
 - expected_values:
-    X5_COOLANT_FILT: 63.05
-  response: 612F105624A210D22
+    X5_COOLANT_FILT: 51.15
+  response: 612F105624A210CAB
 - expected_values:
     X5_COOLANT_FILT: 110.55
   response: 612F105624A210EFD

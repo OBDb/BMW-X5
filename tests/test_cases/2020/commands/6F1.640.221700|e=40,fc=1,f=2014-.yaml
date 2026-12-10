@@ -11,6 +11,11 @@ test_cases:
     640F110076217000000
     640F121CD01FFFFFFFF
 - expected_values:
+    X5_ODO_2: 71581
+  response: |-
+    640F110076217000001
+    640F121179DFFFFFFFF
+- expected_values:
     X5_ODO_2: 142229
   response: |-
     640F110076217000002
