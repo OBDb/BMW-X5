@@ -4,5 +4,5 @@ test_cases:
     X5_4650: 22.5
   response: 612F1046246505E
 - expected_values:
-    X5_4650: 45.75
-  response: 612F1046246507D
+    X5_4650: 52.5
+  response: 612F10462465086
