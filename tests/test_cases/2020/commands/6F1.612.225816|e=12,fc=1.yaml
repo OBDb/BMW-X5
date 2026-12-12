@@ -1,8 +1,8 @@
 command_id: 6F1.612.225816|e=12,fc=1
 test_cases:
 - expected_values:
-    X5_LAMBDA_SETPOINT: 0.90723
-  response: 612F1056258160E84
+    X5_LAMBDA_SETPOINT: 0.90259
+  response: 612F1056258160E71
 - expected_values:
     X5_LAMBDA_SETPOINT: 0.99976
   response: 612F1056258160FFF
