@@ -1,0 +1,14 @@
+command_id: 6F1.612.224402|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OIL_T_AFTER_FLT: 21
+  response: 612F105624402005C
+- expected_values:
+    X5_OIL_T_AFTER_FLT: 25.5
+  response: 612F1056244020062
+- expected_values:
+    X5_OIL_T_AFTER_FLT: 57.75
+  response: 612F105624402008D
+- expected_values:
+    X5_OIL_T_AFTER_FLT: 58.5
+  response: 612F105624402008E
