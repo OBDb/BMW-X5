@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_ENG_OIL_LEVEL: 253
   response: 612F104625811FD
+- expected_values:
+    X5_ENG_OIL_LEVEL: 255
+  response: 612F104625811FF

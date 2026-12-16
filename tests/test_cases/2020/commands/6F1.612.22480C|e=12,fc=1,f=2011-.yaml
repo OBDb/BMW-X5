@@ -10,5 +10,14 @@ test_cases:
     X5_ENG_MANAGEMENT_TGT: 16.00781
   response: 612F10562480C02AB
 - expected_values:
+    X5_ENG_MANAGEMENT_TGT: 24.9375
+  response: 612F10562480C0428
+- expected_values:
+    X5_ENG_MANAGEMENT_TGT: 25.21875
+  response: 612F10562480C0434
+- expected_values:
+    X5_ENG_MANAGEMENT_TGT: 59.29688
+  response: 612F10562480C09E2
+- expected_values:
     X5_ENG_MANAGEMENT_TGT: 65.92969
   response: 612F10562480C0AFD

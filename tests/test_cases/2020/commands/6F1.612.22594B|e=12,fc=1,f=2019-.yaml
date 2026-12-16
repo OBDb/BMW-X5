@@ -4,17 +4,11 @@ test_cases:
     X5_FUEL_PMP_CTRL_DUTY: 45.42
   response: 612F10562594B11BE
 - expected_values:
-    X5_FUEL_PMP_CTRL_DUTY: 46.72
-  response: 612F10562594B1240
+    X5_FUEL_PMP_CTRL_DUTY: 46.37
+  response: 612F10562594B121D
 - expected_values:
-    X5_FUEL_PMP_CTRL_DUTY: 47.14
-  response: 612F10562594B126A
-- expected_values:
-    X5_FUEL_PMP_CTRL_DUTY: 47.67
-  response: 612F10562594B129F
-- expected_values:
-    X5_FUEL_PMP_CTRL_DUTY: 49.4
-  response: 612F10562594B134C
+    X5_FUEL_PMP_CTRL_DUTY: 48.5
+  response: 612F10562594B12F2
 - expected_values:
     X5_FUEL_PMP_CTRL_DUTY: 53.03
   response: 612F10562594B14B7

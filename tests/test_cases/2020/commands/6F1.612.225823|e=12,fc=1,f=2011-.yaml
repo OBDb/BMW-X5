@@ -1,5 +1,11 @@
 command_id: 6F1.612.225823|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_SHUTDOWN_TIME: 6
+  response: 612F1056258230006
+- expected_values:
     X5_SHUTDOWN_TIME: 21
   response: 612F1056258230015
+- expected_values:
+    X5_SHUTDOWN_TIME: 2928
+  response: 612F1056258230B70

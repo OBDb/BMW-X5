@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     X5_ENERGY_STORAGE_T: 33
   response: 612F1046256EF21
+- expected_values:
+    X5_ENERGY_STORAGE_T: 34
+  response: 612F1046256EF22
+- expected_values:
+    X5_ENERGY_STORAGE_T: 35
+  response: 612F1046256EF23

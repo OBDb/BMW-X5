@@ -7,6 +7,12 @@ test_cases:
     X5_TGT_SPD_ELEC_FAN: 8.59375
   response: 612F1056257AE1600
 - expected_values:
+    X5_TGT_SPD_ELEC_FAN: 8.98438
+  response: 612F1056257AE1700
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 11.71875
+  response: 612F1056257AE1E00
+- expected_values:
     X5_TGT_SPD_ELEC_FAN: 19.92188
   response: 612F1056257AE3300
 - expected_values:
@@ -15,6 +21,9 @@ test_cases:
 - expected_values:
     X5_TGT_SPD_ELEC_FAN: 33.59375
   response: 612F1056257AE5600
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 33.98438
+  response: 612F1056257AE5700
 - expected_values:
     X5_TGT_SPD_ELEC_FAN: 37.10938
   response: 612F1056257AE5F00

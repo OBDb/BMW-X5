@@ -4,11 +4,26 @@ test_cases:
     X5_FILTERED_RAIL_P_ACT_P: 180.54
   response: 612F1056256582343
 - expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 183.02
+  response: 612F10562565823BF
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 184.5
+  response: 612F1056256582409
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 197.04
+  response: 612F105625658267C
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 233.9
+  response: 612F1056256582DAF
+- expected_values:
     X5_FILTERED_RAIL_P_ACT_P: 235.28
   response: 612F1056256582DF4
 - expected_values:
     X5_FILTERED_RAIL_P_ACT_P: 325.82
   response: 612F1056256583FA3
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 339.72
+  response: 612F105625658425A
 - expected_values:
     X5_FILTERED_RAIL_P_ACT_P: 350.16
   response: 612F1056256584464

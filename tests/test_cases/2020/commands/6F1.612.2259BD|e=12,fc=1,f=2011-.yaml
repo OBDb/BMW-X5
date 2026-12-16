@@ -1,7 +1,17 @@
 command_id: 6F1.612.2259BD|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_AVG_CAM_ROT_ANG: 0
+  response: |-
+    612F110076259BD0000
+    612F1210000FFFFFFFF
+- expected_values:
     X5_AVG_CAM_ROT_ANG: -0.59326
   response: |-
     612F110076259BDFFFF
     612F121FFE5FFFFFFFF
+- expected_values:
+    X5_AVG_CAM_ROT_ANG: -0.52734
+  response: |-
+    612F110076259BDFFFF
+    612F121FFE8FFFFFFFF

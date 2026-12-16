@@ -4,11 +4,26 @@ test_cases:
     X5_EFFECTIVE_ENG_POWER: 0
   response: 612F1056245200000
 - expected_values:
+    X5_EFFECTIVE_ENG_POWER: 0.4425
+  response: 612F105624520001D
+- expected_values:
     X5_EFFECTIVE_ENG_POWER: 3.40271
   response: 612F10562452000DF
 - expected_values:
+    X5_EFFECTIVE_ENG_POWER: 3.89099
+  response: 612F10562452000FF
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 6.17981
+  response: 612F1056245200195
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 6.48499
+  response: 612F10562452001A9
+- expected_values:
     X5_EFFECTIVE_ENG_POWER: 11.42883
   response: 612F10562452002ED
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 17.54761
+  response: 612F105624520047E
 - expected_values:
     X5_EFFECTIVE_ENG_POWER: 34.62219
   response: 612F10562452008DD

@@ -4,6 +4,15 @@ test_cases:
     X5_AAT_UNFILTERED: 9
   response: 612F10462551362
 - expected_values:
+    X5_AAT_UNFILTERED: 9.5
+  response: 612F10462551363
+- expected_values:
+    X5_AAT_UNFILTERED: 10
+  response: 612F10462551364
+- expected_values:
+    X5_AAT_UNFILTERED: 12
+  response: 612F10462551368
+- expected_values:
     X5_AAT_UNFILTERED: 12.5
   response: 612F10462551369
 - expected_values:

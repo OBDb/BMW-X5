@@ -4,14 +4,29 @@ test_cases:
     X5_BOOST_P_RAW: 100.32812
   response: 612F1056258DD322A
 - expected_values:
+    X5_BOOST_P_RAW: 100.96875
+  response: 612F1056258DD327C
+- expected_values:
+    X5_BOOST_P_RAW: 101.03125
+  response: 612F1056258DD3284
+- expected_values:
     X5_BOOST_P_RAW: 101.49219
   response: 612F1056258DD32BF
 - expected_values:
     X5_BOOST_P_RAW: 101.70312
   response: 612F1056258DD32DA
 - expected_values:
+    X5_BOOST_P_RAW: 101.73438
+  response: 612F1056258DD32DE
+- expected_values:
+    X5_BOOST_P_RAW: 101.79688
+  response: 612F1056258DD32E6
+- expected_values:
     X5_BOOST_P_RAW: 102.6875
   response: 612F1056258DD3358
+- expected_values:
+    X5_BOOST_P_RAW: 110.46094
+  response: 612F1056258DD373B
 - expected_values:
     X5_BOOST_P_RAW: 118.54688
   response: 612F1056258DD3B46

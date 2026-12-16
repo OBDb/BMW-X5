@@ -7,6 +7,21 @@ test_cases:
     X5_CELL_V_CELL_4: 2.171
   response: 612F1056256F5087B
 - expected_values:
+    X5_CELL_V_CELL_4: 2.183
+  response: 612F1056256F50887
+- expected_values:
+    X5_CELL_V_CELL_4: 2.22
+  response: 612F1056256F508AC
+- expected_values:
+    X5_CELL_V_CELL_4: 2.231
+  response: 612F1056256F508B7
+- expected_values:
+    X5_CELL_V_CELL_4: 2.236
+  response: 612F1056256F508BC
+- expected_values:
+    X5_CELL_V_CELL_4: 2.245
+  response: 612F1056256F508C5
+- expected_values:
     X5_CELL_V_CELL_4: 2.269
   response: 612F1056256F508DD
 - expected_values:

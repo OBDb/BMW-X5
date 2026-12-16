@@ -4,17 +4,8 @@ test_cases:
     X5_VSS_FRONT_OR_REAR: 0
   response: 612F1056259EB0000
 - expected_values:
-    X5_VSS_FRONT_OR_REAR: 28.40625
-  response: 612F1056259EB0E34
-- expected_values:
-    X5_VSS_FRONT_OR_REAR: 36.09375
-  response: 612F1056259EB120C
-- expected_values:
-    X5_VSS_FRONT_OR_REAR: 41.40625
-  response: 612F1056259EB14B4
-- expected_values:
-    X5_VSS_FRONT_OR_REAR: 63.25
-  response: 612F1056259EB1FA0
+    X5_VSS_FRONT_OR_REAR: 13.96875
+  response: 612F1056259EB06FC
 - expected_values:
     X5_VSS_FRONT_OR_REAR: 73
   response: 612F1056259EB2480

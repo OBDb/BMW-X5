@@ -4,17 +4,8 @@ test_cases:
     X5_CTRL_DIFF_BOOST_P_1: 0.075
   response: 612F1056245360006
 - expected_values:
-    X5_CTRL_DIFF_BOOST_P_1: -16.6875
-  response: 612F105624536FAC9
+    X5_CTRL_DIFF_BOOST_P_1: -2.2
+  response: 612F105624536FF50
 - expected_values:
-    X5_CTRL_DIFF_BOOST_P_1: -14.8875
-  response: 612F105624536FB59
-- expected_values:
-    X5_CTRL_DIFF_BOOST_P_1: -5.9
-  response: 612F105624536FE28
-- expected_values:
-    X5_CTRL_DIFF_BOOST_P_1: -4.45
-  response: 612F105624536FE9C
-- expected_values:
-    X5_CTRL_DIFF_BOOST_P_1: -0.0625
-  response: 612F105624536FFFB
+    X5_CTRL_DIFF_BOOST_P_1: -0.0375
+  response: 612F105624536FFFD

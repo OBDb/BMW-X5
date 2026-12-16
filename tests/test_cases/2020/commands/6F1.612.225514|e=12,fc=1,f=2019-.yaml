@@ -4,11 +4,20 @@ test_cases:
     X5_AAT_PHYSICAL_RAW: 8.96
   response: 612F1056255140B05
 - expected_values:
+    X5_AAT_PHYSICAL_RAW: 9.46
+  response: 612F1056255140B0A
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 9.96
+  response: 612F1056255140B0F
+- expected_values:
     X5_AAT_PHYSICAL_RAW: 10.46
   response: 612F1056255140B14
 - expected_values:
     X5_AAT_PHYSICAL_RAW: 12.46
   response: 612F1056255140B28
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 13.46
+  response: 612F1056255140B32
 - expected_values:
     X5_AAT_PHYSICAL_RAW: 14.46
   response: 612F1056255140B3C

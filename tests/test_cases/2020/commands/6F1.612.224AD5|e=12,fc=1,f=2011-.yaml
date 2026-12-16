@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     X5_FUEL_T: 86.25
   response: 612F104624AD5B3
+- expected_values:
+    X5_FUEL_T: 88.5
+  response: 612F104624AD5B6
+- expected_values:
+    X5_FUEL_T: 89.25
+  response: 612F104624AD5B7

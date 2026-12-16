@@ -4,11 +4,20 @@ test_cases:
     X5_VARIABLE_VLV_TIM_TGT: 0.78735
   response: 612F10562587B0081
 - expected_values:
+    X5_VARIABLE_VLV_TIM_TGT: 0.96436
+  response: 612F10562587B009E
+- expected_values:
     X5_VARIABLE_VLV_TIM_TGT: 1.75171
   response: 612F10562587B011F
 - expected_values:
+    X5_VARIABLE_VLV_TIM_TGT: 2.63062
+  response: 612F10562587B01AF
+- expected_values:
     X5_VARIABLE_VLV_TIM_TGT: 6.14624
   response: 612F10562587B03EF
+- expected_values:
+    X5_VARIABLE_VLV_TIM_TGT: 7.1167
+  response: 612F10562587B048E
 - expected_values:
     X5_VARIABLE_VLV_TIM_TGT: 14.84985
   response: 612F10562587B0981

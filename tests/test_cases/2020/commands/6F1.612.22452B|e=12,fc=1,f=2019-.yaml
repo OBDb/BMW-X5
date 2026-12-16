@@ -4,17 +4,8 @@ test_cases:
     X5_TGT_INT_SPREAD: 61.5
   response: 612F10562452B0267
 - expected_values:
-    X5_TGT_INT_SPREAD: 84.3
-  response: 612F10562452B034B
+    X5_TGT_INT_SPREAD: 75.1
+  response: 612F10562452B02EF
 - expected_values:
-    X5_TGT_INT_SPREAD: 89.2
-  response: 612F10562452B037C
-- expected_values:
-    X5_TGT_INT_SPREAD: 89.5
-  response: 612F10562452B037F
-- expected_values:
-    X5_TGT_INT_SPREAD: 94.3
-  response: 612F10562452B03AF
-- expected_values:
-    X5_TGT_INT_SPREAD: 95.1
-  response: 612F10562452B03B7
+    X5_TGT_INT_SPREAD: 105.5
+  response: 612F10562452B041F

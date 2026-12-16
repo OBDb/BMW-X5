@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     X5_TGT_V_VVT_POS: 2.94219
   response: 612F1056258F60EB6
+- expected_values:
+    X5_TGT_V_VVT_POS: -2.03516
+  response: 612F1056258F6F5D3
+- expected_values:
+    X5_TGT_V_VVT_POS: -1.07734
+  response: 612F1056258F6FA9D

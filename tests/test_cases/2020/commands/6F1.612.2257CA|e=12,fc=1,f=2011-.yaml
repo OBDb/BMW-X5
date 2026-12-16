@@ -4,14 +4,29 @@ test_cases:
     X5_INT_MANIFOLD_P_P: 88.07031
   response: 612F1056257CA5812
 - expected_values:
+    X5_INT_MANIFOLD_P_P: 90.60938
+  response: 612F1056257CA5A9C
+- expected_values:
     X5_INT_MANIFOLD_P_P: 91.34375
   response: 612F1056257CA5B58
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 91.64062
+  response: 612F1056257CA5BA4
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 91.75781
+  response: 612F1056257CA5BC2
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 91.85938
+  response: 612F1056257CA5BDC
 - expected_values:
     X5_INT_MANIFOLD_P_P: 91.89062
   response: 612F1056257CA5BE4
 - expected_values:
     X5_INT_MANIFOLD_P_P: 92.05469
   response: 612F1056257CA5C0E
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 92.39062
+  response: 612F1056257CA5C64
 - expected_values:
     X5_INT_MANIFOLD_P_P: 93.27344
   response: 612F1056257CA5D46

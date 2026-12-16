@@ -4,5 +4,8 @@ test_cases:
     X5_AIR_DAMPER_ACT_POS: 10000
   response: 612F105624ACD2710
 - expected_values:
+    X5_AIR_DAMPER_ACT_POS: 10150
+  response: 612F105624ACD27A6
+- expected_values:
     X5_AIR_DAMPER_ACT_POS: 11260
   response: 612F105624ACD2BFC

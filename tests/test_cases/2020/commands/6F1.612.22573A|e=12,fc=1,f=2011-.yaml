@@ -13,5 +13,17 @@ test_cases:
     X5_INT_MANIFOLD_TGT_P: 9.38672
   response: 612F10562573A0963
 - expected_values:
+    X5_INT_MANIFOLD_TGT_P: 9.69922
+  response: 612F10562573A09B3
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 9.98438
+  response: 612F10562573A09FC
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 10.0625
+  response: 612F10562573A0A10
+- expected_values:
     X5_INT_MANIFOLD_TGT_P: 10.1875
   response: 612F10562573A0A30
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 11.78516
+  response: 612F10562573A0BC9

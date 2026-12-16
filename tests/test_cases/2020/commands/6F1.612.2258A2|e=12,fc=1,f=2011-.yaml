@@ -1,20 +1,14 @@
 command_id: 6F1.612.2258A2|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X5_ACT_ECCENTRIC_ANG: 22.8
-  response: 612F1056258A200E4
+    X5_ACT_ECCENTRIC_ANG: 20.7
+  response: 612F1056258A200CF
+- expected_values:
+    X5_ACT_ECCENTRIC_ANG: 25.2
+  response: 612F1056258A200FC
 - expected_values:
     X5_ACT_ECCENTRIC_ANG: 25.8
   response: 612F1056258A20102
-- expected_values:
-    X5_ACT_ECCENTRIC_ANG: 28.2
-  response: 612F1056258A2011A
-- expected_values:
-    X5_ACT_ECCENTRIC_ANG: 34.1
-  response: 612F1056258A20155
-- expected_values:
-    X5_ACT_ECCENTRIC_ANG: 39.7
-  response: 612F1056258A2018D
 - expected_values:
     X5_ACT_ECCENTRIC_ANG: 82.9
   response: 612F1056258A2033D

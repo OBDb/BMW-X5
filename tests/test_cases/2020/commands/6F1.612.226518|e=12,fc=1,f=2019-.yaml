@@ -4,11 +4,23 @@ test_cases:
     X5_ELEC_FAN_TGT: 5.46
   response: 612F1056265180222
 - expected_values:
+    X5_ELEC_FAN_TGT: 8.98
+  response: 612F1056265180382
+- expected_values:
     X5_ELEC_FAN_TGT: 9.76
   response: 612F10562651803D0
 - expected_values:
+    X5_ELEC_FAN_TGT: 11.71
+  response: 612F1056265180493
+- expected_values:
+    X5_ELEC_FAN_TGT: 19.92
+  response: 612F10562651807C8
+- expected_values:
     X5_ELEC_FAN_TGT: 20.31
   response: 612F10562651807EF
+- expected_values:
+    X5_ELEC_FAN_TGT: 29.68
+  response: 612F1056265180B98
 - expected_values:
     X5_ELEC_FAN_TGT: 32.81
   response: 612F1056265180CD1

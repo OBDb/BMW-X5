@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X5_AAT_20_DEGREES_29: 56.70471
   response: 612F105624AFC912A
+- expected_values:
+    X5_AAT_20_DEGREES_29: 56.70624
+  response: 612F105624AFC912B

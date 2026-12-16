@@ -17,4 +17,10 @@ test_cases:
   response: 612F105625815029C
 - expected_values:
     X5_BAT_V: 0.1884
+  response: 612F105625815029D
+- expected_values:
+    X5_BAT_V: 0.1884
   response: 612F10562581502A7
+- expected_values:
+    X5_BAT_V: 0.1884
+  response: 612F10562581502B2

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X5_AAT_12: 8
   response: 612F10462551260
+- expected_values:
+    X5_AAT_12: 8.5
+  response: 612F10462551261

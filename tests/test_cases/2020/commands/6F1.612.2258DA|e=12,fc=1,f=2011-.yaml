@@ -7,11 +7,26 @@ test_cases:
     X5_COORDINATED_TQ: 0.00916
   response: 612F1056258DA0006
 - expected_values:
+    X5_COORDINATED_TQ: 0.02899
+  response: 612F1056258DA0013
+- expected_values:
+    X5_COORDINATED_TQ: 4.18701
+  response: 612F1056258DA0AB8
+- expected_values:
     X5_COORDINATED_TQ: 5.66254
   response: 612F1056258DA0E7F
 - expected_values:
     X5_COORDINATED_TQ: 7.12738
   response: 612F1056258DA123F
+- expected_values:
+    X5_COORDINATED_TQ: 7.34558
+  response: 612F1056258DA12CE
+- expected_values:
+    X5_COORDINATED_TQ: 9.66187
+  response: 612F1056258DA18BC
+- expected_values:
+    X5_COORDINATED_TQ: 16.95709
+  response: 612F1056258DA2B69
 - expected_values:
     X5_COORDINATED_TQ: 38.13324
   response: 612F1056258DA619F

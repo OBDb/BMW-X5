@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F1100762558E0001
     612F1211F72FFFFFFFF
+- expected_values:
+    X5_MILEAGE_FUEL: 73588
+  response: |-
+    612F1100762558E0001
+    612F1211F74FFFFFFFF

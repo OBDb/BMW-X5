@@ -4,17 +4,8 @@ test_cases:
     X5_REL_ECCENTRIC_ANG: -152
   response: 612F1056258A6FA10
 - expected_values:
-    X5_REL_ECCENTRIC_ANG: -148.5
-  response: 612F1056258A6FA33
-- expected_values:
     X5_REL_ECCENTRIC_ANG: -126.5
   response: 612F1056258A6FB0F
-- expected_values:
-    X5_REL_ECCENTRIC_ANG: -97.5
-  response: 612F1056258A6FC31
-- expected_values:
-    X5_REL_ECCENTRIC_ANG: -40.8
-  response: 612F1056258A6FE68
 - expected_values:
     X5_REL_ECCENTRIC_ANG: -1.8
   response: 612F1056258A6FFEE

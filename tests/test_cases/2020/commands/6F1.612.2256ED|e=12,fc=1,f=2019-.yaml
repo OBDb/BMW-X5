@@ -10,8 +10,20 @@ test_cases:
     X5_POLE_V_ENERGY: 13.11
   response: 612F1056256ED3336
 - expected_values:
+    X5_POLE_V_ENERGY: 13.19
+  response: 612F1056256ED3386
+- expected_values:
+    X5_POLE_V_ENERGY: 13.685
+  response: 612F1056256ED3575
+- expected_values:
+    X5_POLE_V_ENERGY: 13.69
+  response: 612F1056256ED357A
+- expected_values:
     X5_POLE_V_ENERGY: 13.905
   response: 612F1056256ED3651
+- expected_values:
+    X5_POLE_V_ENERGY: 14.285
+  response: 612F1056256ED37CD
 - expected_values:
     X5_POLE_V_ENERGY: 14.38
   response: 612F1056256ED382C

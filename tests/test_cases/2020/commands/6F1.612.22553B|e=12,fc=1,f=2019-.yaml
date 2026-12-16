@@ -4,6 +4,15 @@ test_cases:
     X5_TGT_WHL_TQ_ACCEL: 0
   response: 612F10562553B0000
 - expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 110
+  response: 612F10562553B006E
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 900
+  response: 612F10562553B0384
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 967
+  response: 612F10562553B03C7
+- expected_values:
     X5_TGT_WHL_TQ_ACCEL: 1835
   response: 612F10562553B072B
 - expected_values:
@@ -12,3 +21,6 @@ test_cases:
 - expected_values:
     X5_TGT_WHL_TQ_ACCEL: -278
   response: 612F10562553BFEEA
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: -135
+  response: 612F10562553BFF79

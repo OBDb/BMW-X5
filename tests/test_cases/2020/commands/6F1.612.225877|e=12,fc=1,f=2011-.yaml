@@ -10,5 +10,17 @@ test_cases:
     X5_VARIABLE_VLV_TIM_MOTOR: 60
   response: 612F105625877003C
 - expected_values:
+    X5_VARIABLE_VLV_TIM_MOTOR: 90
+  response: 612F105625877005A
+- expected_values:
+    X5_VARIABLE_VLV_TIM_MOTOR: 120
+  response: 612F1056258770078
+- expected_values:
     X5_VARIABLE_VLV_TIM_MOTOR: 180
   response: 612F10562587700B4
+- expected_values:
+    X5_VARIABLE_VLV_TIM_MOTOR: 210
+  response: 612F10562587700D2
+- expected_values:
+    X5_VARIABLE_VLV_TIM_MOTOR: 330
+  response: 612F105625877014A

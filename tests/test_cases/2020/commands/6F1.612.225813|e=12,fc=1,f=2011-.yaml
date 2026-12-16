@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     X5_REL_AIR_FILLING: 30
   response: 612F10462581328
+- expected_values:
+    X5_REL_AIR_FILLING: 38.25
+  response: 612F10462581333
+- expected_values:
+    X5_REL_AIR_FILLING: 43.5
+  response: 612F1046258133A
+- expected_values:
+    X5_REL_AIR_FILLING: 63.75
+  response: 612F10462581355

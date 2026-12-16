@@ -4,11 +4,26 @@ test_cases:
     X5_RPM_HIRES: 707
   response: 612F10562592A0586
 - expected_values:
+    X5_RPM_HIRES: 1115
+  response: 612F10562592A08B6
+- expected_values:
     X5_RPM_HIRES: 1154.5
   response: 612F10562592A0905
 - expected_values:
+    X5_RPM_HIRES: 1169.5
+  response: 612F10562592A0923
+- expected_values:
+    X5_RPM_HIRES: 1439.5
+  response: 612F10562592A0B3F
+- expected_values:
     X5_RPM_HIRES: 1441
   response: 612F10562592A0B42
+- expected_values:
+    X5_RPM_HIRES: 1447
+  response: 612F10562592A0B4E
+- expected_values:
+    X5_RPM_HIRES: 1491
+  response: 612F10562592A0BA6
 - expected_values:
     X5_RPM_HIRES: 1624.5
   response: 612F10562592A0CB1

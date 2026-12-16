@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X5_INTERNAL_RES_ENERGY: 2.88
   response: 612F1056259AE05A0
+- expected_values:
+    X5_INTERNAL_RES_ENERGY: 2.89
+  response: 612F1056259AE05A5

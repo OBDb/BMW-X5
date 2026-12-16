@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_ENG_OIL_LEVEL_ABOVE_MIN: 2.53
   response: 612F10462442FFD
+- expected_values:
+    X5_ENG_OIL_LEVEL_ABOVE_MIN: 2.55
+  response: 612F10462442FFF

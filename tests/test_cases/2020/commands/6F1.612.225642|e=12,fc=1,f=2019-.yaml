@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     X5_TQ_RESERVE: 5
   response: 612F1056256420808
+- expected_values:
+    X5_TQ_RESERVE: 5.5
+  response: 612F1056256420809
+- expected_values:
+    X5_TQ_RESERVE: 85.5
+  response: 612F10562564208A9

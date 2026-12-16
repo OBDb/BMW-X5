@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_ENG_T_SWITCHED_OFF_12: 92.66
   response: 612F1056258D10E4A
+- expected_values:
+    X5_ENG_T_SWITCHED_OFF_12: 102.56
+  response: 612F1056258D10EAD

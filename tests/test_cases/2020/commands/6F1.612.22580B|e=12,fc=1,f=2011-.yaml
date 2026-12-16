@@ -4,14 +4,11 @@ test_cases:
     X5_INT_MAP: 88.82422
   response: 612F10562580B58D3
 - expected_values:
-    X5_INT_MAP: 91.64844
-  response: 612F10562580B5BA6
+    X5_INT_MAP: 91.97266
+  response: 612F10562580B5BF9
 - expected_values:
-    X5_INT_MAP: 91.66016
-  response: 612F10562580B5BA9
+    X5_INT_MAP: 93.17188
+  response: 612F10562580B5D2C
 - expected_values:
-    X5_INT_MAP: 93.54688
-  response: 612F10562580B5D8C
-- expected_values:
-    X5_INT_MAP: 93.84766
-  response: 612F10562580B5DD9
+    X5_INT_MAP: 99.23438
+  response: 612F10562580B633C

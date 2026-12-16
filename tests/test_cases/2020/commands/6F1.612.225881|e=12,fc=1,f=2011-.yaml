@@ -7,8 +7,14 @@ test_cases:
     X5_ACT_GEAR: 1
   response: 612F10462588101
 - expected_values:
+    X5_ACT_GEAR: 2
+  response: 612F10462588102
+- expected_values:
     X5_ACT_GEAR: 3
   response: 612F10462588103
+- expected_values:
+    X5_ACT_GEAR: 4
+  response: 612F10462588104
 - expected_values:
     X5_ACT_GEAR: 5
   response: 612F10462588105

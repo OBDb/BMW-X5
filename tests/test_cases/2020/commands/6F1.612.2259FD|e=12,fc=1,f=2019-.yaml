@@ -10,8 +10,20 @@ test_cases:
     X5_TGT_IGN_ANG_TQ: 7.5
   response: 612F1046259FD0A
 - expected_values:
+    X5_TGT_IGN_ANG_TQ: 13.5
+  response: 612F1046259FD12
+- expected_values:
     X5_TGT_IGN_ANG_TQ: 18
   response: 612F1046259FD18
 - expected_values:
     X5_TGT_IGN_ANG_TQ: 22.5
   response: 612F1046259FD1E
+- expected_values:
+    X5_TGT_IGN_ANG_TQ: 33
+  response: 612F1046259FD2C
+- expected_values:
+    X5_TGT_IGN_ANG_TQ: -22.5
+  response: 612F1046259FDE2
+- expected_values:
+    X5_TGT_IGN_ANG_TQ: -2.25
+  response: 612F1046259FDFD

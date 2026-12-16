@@ -4,17 +4,8 @@ test_cases:
     X5_MAX_PERMISSIBLE_VEH: 1.346
   response: 612F1056256FA0542
 - expected_values:
-    X5_MAX_PERMISSIBLE_VEH: 1.71
-  response: 612F1056256FA06AE
+    X5_MAX_PERMISSIBLE_VEH: 3.802
+  response: 612F1056256FA0EDA
 - expected_values:
-    X5_MAX_PERMISSIBLE_VEH: 2.146
-  response: 612F1056256FA0862
-- expected_values:
-    X5_MAX_PERMISSIBLE_VEH: 2.151
-  response: 612F1056256FA0867
-- expected_values:
-    X5_MAX_PERMISSIBLE_VEH: 2.5
-  response: 612F1056256FA09C4
-- expected_values:
-    X5_MAX_PERMISSIBLE_VEH: 2.982
-  response: 612F1056256FA0BA6
+    X5_MAX_PERMISSIBLE_VEH: -0.459
+  response: 612F1056256FAFE35

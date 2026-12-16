@@ -4,14 +4,29 @@ test_cases:
     X5_FILTERED_SPARK_3: 1.189
   response: 612F1056258E704A5
 - expected_values:
+    X5_FILTERED_SPARK_3: 1.814
+  response: 612F1056258E70716
+- expected_values:
     X5_FILTERED_SPARK_3: 2.064
   response: 612F1056258E70810
 - expected_values:
     X5_FILTERED_SPARK_3: 2.322
   response: 612F1056258E70912
 - expected_values:
+    X5_FILTERED_SPARK_3: 2.487
+  response: 612F1056258E709B7
+- expected_values:
     X5_FILTERED_SPARK_3: 2.602
   response: 612F1056258E70A2A
 - expected_values:
     X5_FILTERED_SPARK_3: 2.864
   response: 612F1056258E70B30
+- expected_values:
+    X5_FILTERED_SPARK_3: 2.926
+  response: 612F1056258E70B6E
+- expected_values:
+    X5_FILTERED_SPARK_3: 3.088
+  response: 612F1056258E70C10
+- expected_values:
+    X5_FILTERED_SPARK_3: 3.338
+  response: 612F1056258E70D0A
