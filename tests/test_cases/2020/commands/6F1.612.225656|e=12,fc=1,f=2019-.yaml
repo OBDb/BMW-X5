@@ -1,0 +1,17 @@
+command_id: 6F1.612.225656|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_FUEL_VOLUME_FLOW: 0
+  response: 612F1056256560000
+- expected_values:
+    X5_FUEL_VOLUME_FLOW: 0.96075
+  response: 612F1056256560326
+- expected_values:
+    X5_FUEL_VOLUME_FLOW: 3.26608
+  response: 612F1056256560AB4
+- expected_values:
+    X5_FUEL_VOLUME_FLOW: 5.1113
+  response: 612F10562565610C0
+- expected_values:
+    X5_FUEL_VOLUME_FLOW: 5.77405
+  response: 612F10562565612EC

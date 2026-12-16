@@ -1,0 +1,17 @@
+command_id: 6F1.612.2255A5|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 200.96
+  response: 612F1056255A51285
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 315.86
+  response: 612F1056255A51702
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 421.06
+  response: 612F1056255A51B1E
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 689.96
+  response: 612F1056255A5259F
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 734.26
+  response: 612F1056255A5275A

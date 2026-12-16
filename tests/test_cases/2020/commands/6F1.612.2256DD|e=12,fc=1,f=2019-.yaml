@@ -1,0 +1,20 @@
+command_id: 6F1.612.2256DD|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_DIFF_P_SENS_MODEL: 0.41406
+  response: 612F1056256DD006A
+- expected_values:
+    X5_DIFF_P_SENS_MODEL: 0.77734
+  response: 612F1056256DD00C7
+- expected_values:
+    X5_DIFF_P_SENS_MODEL: 0.89453
+  response: 612F1056256DD00E5
+- expected_values:
+    X5_DIFF_P_SENS_MODEL: 1.39844
+  response: 612F1056256DD0166
+- expected_values:
+    X5_DIFF_P_SENS_MODEL: 1.41797
+  response: 612F1056256DD016B
+- expected_values:
+    X5_DIFF_P_SENS_MODEL: -1.86328
+  response: 612F1056256DDFE23

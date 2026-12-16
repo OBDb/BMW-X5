@@ -1,0 +1,20 @@
+command_id: 6F1.612.225533|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ACCEL_SECONDARY_AXIS: 0
+  response: 612F1056255330000
+- expected_values:
+    X5_ACCEL_SECONDARY_AXIS: 0.291
+  response: 612F1056255330123
+- expected_values:
+    X5_ACCEL_SECONDARY_AXIS: 1.079
+  response: 612F1056255330437
+- expected_values:
+    X5_ACCEL_SECONDARY_AXIS: 1.251
+  response: 612F10562553304E3
+- expected_values:
+    X5_ACCEL_SECONDARY_AXIS: -0.183
+  response: 612F105625533FF49
+- expected_values:
+    X5_ACCEL_SECONDARY_AXIS: -0.017
+  response: 612F105625533FFEF

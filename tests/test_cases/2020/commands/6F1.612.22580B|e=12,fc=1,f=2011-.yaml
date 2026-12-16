@@ -1,0 +1,17 @@
+command_id: 6F1.612.22580B|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_INT_MAP: 88.82422
+  response: 612F10562580B58D3
+- expected_values:
+    X5_INT_MAP: 91.64844
+  response: 612F10562580B5BA6
+- expected_values:
+    X5_INT_MAP: 91.66016
+  response: 612F10562580B5BA9
+- expected_values:
+    X5_INT_MAP: 93.54688
+  response: 612F10562580B5D8C
+- expected_values:
+    X5_INT_MAP: 93.84766
+  response: 612F10562580B5DD9

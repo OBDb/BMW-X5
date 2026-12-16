@@ -1,0 +1,14 @@
+command_id: 6F1.612.225608|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_SUP_V: 12.8
+  response: 612F1056256080080
+- expected_values:
+    X5_SUP_V: 12.9
+  response: 612F1056256080081
+- expected_values:
+    X5_SUP_V: 13.1
+  response: 612F1056256080083
+- expected_values:
+    X5_SUP_V: 13.4
+  response: 612F1056256080086

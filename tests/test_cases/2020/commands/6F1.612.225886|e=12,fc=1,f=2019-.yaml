@@ -1,0 +1,32 @@
+command_id: 6F1.612.225886|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.09034
+  response: |-
+    612F110076258860001
+    612F121CE8FFFFFFFFF
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.09241
+  response: |-
+    612F110076258860001
+    612F121D929FFFFFFFF
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.11001
+  response: |-
+    612F110076258860002
+    612F1213346FFFFFFFF
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.11606
+  response: |-
+    612F110076258860002
+    612F1215243FFFFFFFF
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.12392
+  response: |-
+    612F110076258860002
+    612F1217A7BFFFFFFFF
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.12454
+  response: |-
+    612F110076258860002
+    612F1217DAAFFFFFFFF

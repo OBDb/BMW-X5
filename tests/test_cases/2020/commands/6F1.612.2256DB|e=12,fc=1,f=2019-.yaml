@@ -1,0 +1,17 @@
+command_id: 6F1.612.2256DB|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2466.4
+  response: 612F1056256DB302C
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2469
+  response: 612F1056256DB3039
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2559.2
+  response: 612F1056256DB31FC
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2716.6
+  response: 612F1056256DB350F
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2834.6
+  response: 612F1056256DB375D

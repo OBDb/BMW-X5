@@ -1,0 +1,20 @@
+command_id: 6F1.612.225815|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_BAT_V: 0.1884
+  response: 612F1056258150280
+- expected_values:
+    X5_BAT_V: 0.1884
+  response: 612F1056258150282
+- expected_values:
+    X5_BAT_V: 0.1884
+  response: 612F105625815028A
+- expected_values:
+    X5_BAT_V: 0.1884
+  response: 612F105625815028B
+- expected_values:
+    X5_BAT_V: 0.1884
+  response: 612F105625815029C
+- expected_values:
+    X5_BAT_V: 0.1884
+  response: 612F10562581502A7

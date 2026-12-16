@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259AE|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_INTERNAL_RES_ENERGY: 2.86
+  response: 612F1056259AE0596
+- expected_values:
+    X5_INTERNAL_RES_ENERGY: 2.87
+  response: 612F1056259AE059B
+- expected_values:
+    X5_INTERNAL_RES_ENERGY: 2.88
+  response: 612F1056259AE05A0

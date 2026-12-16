@@ -1,0 +1,17 @@
+command_id: 6F1.612.2256ED|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_POLE_V_ENERGY: 12.925
+  response: 612F1056256ED327D
+- expected_values:
+    X5_POLE_V_ENERGY: 13.015
+  response: 612F1056256ED32D7
+- expected_values:
+    X5_POLE_V_ENERGY: 13.11
+  response: 612F1056256ED3336
+- expected_values:
+    X5_POLE_V_ENERGY: 13.905
+  response: 612F1056256ED3651
+- expected_values:
+    X5_POLE_V_ENERGY: 14.38
+  response: 612F1056256ED382C

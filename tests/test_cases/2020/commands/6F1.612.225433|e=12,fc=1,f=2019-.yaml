@@ -1,0 +1,8 @@
+command_id: 6F1.612.225433|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP_1_1: 293.6
+  response: 612F1056254330B78
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP_1_1: 368
+  response: 612F1056254330E60

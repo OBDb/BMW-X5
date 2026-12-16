@@ -1,0 +1,14 @@
+command_id: 6F1.612.22480C|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_ENG_MANAGEMENT_TGT: 13.5
+  response: 612F10562480C0240
+- expected_values:
+    X5_ENG_MANAGEMENT_TGT: 13.66406
+  response: 612F10562480C0247
+- expected_values:
+    X5_ENG_MANAGEMENT_TGT: 16.00781
+  response: 612F10562480C02AB
+- expected_values:
+    X5_ENG_MANAGEMENT_TGT: 65.92969
+  response: 612F10562480C0AFD
