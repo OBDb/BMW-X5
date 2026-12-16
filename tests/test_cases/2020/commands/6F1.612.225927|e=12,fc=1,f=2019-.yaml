@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X5_ELEC_WASTEGATE_POS_0_100: 5.85938
   response: 612F1046259270F
+- expected_values:
+    X5_ELEC_WASTEGATE_POS_0_100: 84.76562
+  response: 612F104625927D9

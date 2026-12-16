@@ -13,5 +13,17 @@ test_cases:
     X5_MIN_RAW_IAT: 24.86
   response: 612F1056255180BA4
 - expected_values:
+    X5_MIN_RAW_IAT: 27.46
+  response: 612F1056255180BBE
+- expected_values:
     X5_MIN_RAW_IAT: 29.26
   response: 612F1056255180BD0
+- expected_values:
+    X5_MIN_RAW_IAT: 29.46
+  response: 612F1056255180BD2
+- expected_values:
+    X5_MIN_RAW_IAT: 33.66
+  response: 612F1056255180BFC
+- expected_values:
+    X5_MIN_RAW_IAT: 36.56
+  response: 612F1056255180C19

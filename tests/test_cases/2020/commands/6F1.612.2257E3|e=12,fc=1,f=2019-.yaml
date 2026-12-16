@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     X5_TIME_SINCE_LAST_REFUELING: 3065
   response: 612F1056257E30BF9
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 3113
+  response: 612F1056257E30C29
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 3114
+  response: 612F1056257E30C2A
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 3115
+  response: 612F1056257E30C2B
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 3116
+  response: 612F1056257E30C2C

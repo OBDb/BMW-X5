@@ -4,6 +4,9 @@ test_cases:
     X5_OXYGEN_STORAGE_CAP: 110
   response: 612F1056258AD044C
 - expected_values:
+    X5_OXYGEN_STORAGE_CAP: 110.6
+  response: 612F1056258AD0452
+- expected_values:
     X5_OXYGEN_STORAGE_CAP: 112.2
   response: 612F1056258AD0462
 - expected_values:
@@ -12,6 +15,15 @@ test_cases:
 - expected_values:
     X5_OXYGEN_STORAGE_CAP: 126.7
   response: 612F1056258AD04F3
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP: 131.9
+  response: 612F1056258AD0527
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP: 136
+  response: 612F1056258AD0550
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP: 139.6
+  response: 612F1056258AD0574
 - expected_values:
     X5_OXYGEN_STORAGE_CAP: 144
   response: 612F1056258AD05A0

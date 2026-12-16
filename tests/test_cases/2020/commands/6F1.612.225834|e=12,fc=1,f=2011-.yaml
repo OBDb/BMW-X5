@@ -1,14 +1,29 @@
 command_id: 6F1.612.225834|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_AMBIENT_P_SENS: 100.79688
+  response: 612F10562583464CC
+- expected_values:
+    X5_AMBIENT_P_SENS: 100.85547
+  response: 612F10562583464DB
+- expected_values:
     X5_AMBIENT_P_SENS: 100.875
   response: 612F10562583464E0
+- expected_values:
+    X5_AMBIENT_P_SENS: 100.89453
+  response: 612F10562583464E5
 - expected_values:
     X5_AMBIENT_P_SENS: 100.91406
   response: 612F10562583464EA
 - expected_values:
+    X5_AMBIENT_P_SENS: 100.93359
+  response: 612F10562583464EF
+- expected_values:
     X5_AMBIENT_P_SENS: 100.94922
   response: 612F10562583464F3
+- expected_values:
+    X5_AMBIENT_P_SENS: 100.98828
+  response: 612F10562583464FD
 - expected_values:
     X5_AMBIENT_P_SENS: 101.08594
   response: 612F1056258346516

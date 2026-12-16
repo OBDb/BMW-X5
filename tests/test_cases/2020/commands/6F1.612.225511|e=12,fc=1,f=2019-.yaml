@@ -4,17 +4,11 @@ test_cases:
     X5_AIR_MASS_FLOW: 10.8
   response: 612F105625511006C
 - expected_values:
-    X5_AIR_MASS_FLOW: 12.9
-  response: 612F1056255110081
+    X5_AIR_MASS_FLOW: 24.3
+  response: 612F10562551100F3
 - expected_values:
-    X5_AIR_MASS_FLOW: 18.2
-  response: 612F10562551100B6
-- expected_values:
-    X5_AIR_MASS_FLOW: 45
-  response: 612F10562551101C2
-- expected_values:
-    X5_AIR_MASS_FLOW: 62.8
-  response: 612F1056255110274
+    X5_AIR_MASS_FLOW: 25.9
+  response: 612F1056255110103
 - expected_values:
     X5_AIR_MASS_FLOW: 90.5
   response: 612F1056255110389

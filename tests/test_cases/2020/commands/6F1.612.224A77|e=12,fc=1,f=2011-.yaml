@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     X5_OUTPUT_DUTY_TANK: 21.35162
   response: 612F105624A7736A9
+- expected_values:
+    X5_OUTPUT_DUTY_TANK: 92.57202
+  response: 612F105624A77ECFC

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_CURRENT_T_ENERGY: 14
   response: 612F1046259A88C
+- expected_values:
+    X5_CURRENT_T_ENERGY: 15
+  response: 612F1046259A88D

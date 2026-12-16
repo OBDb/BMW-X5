@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X5_TQ_CONS_CONV_VIA_CAN: 0.69275
   response: 612F10562582B01C6
+- expected_values:
+    X5_TQ_CONS_CONV_VIA_CAN: 4.35486
+  response: 612F10562582B0B26

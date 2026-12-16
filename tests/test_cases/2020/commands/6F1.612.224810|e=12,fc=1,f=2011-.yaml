@@ -4,14 +4,8 @@ test_cases:
     X5_ROAD_CROSS_SLOPE: -2.55
   response: 612F10562481004CD
 - expected_values:
-    X5_ROAD_CROSS_SLOPE: -2
-  response: 612F10562481004D8
-- expected_values:
     X5_ROAD_CROSS_SLOPE: -0.25
   response: 612F10562481004FB
 - expected_values:
     X5_ROAD_CROSS_SLOPE: 0.25
   response: 612F1056248100505
-- expected_values:
-    X5_ROAD_CROSS_SLOPE: 0.6
-  response: 612F105624810050C

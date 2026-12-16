@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X5_ELEC_WASTEGATE_TGT: 16
   response: 612F1056246594000
+- expected_values:
+    X5_ELEC_WASTEGATE_TGT: 16.99902
+  response: 612F10562465943FF

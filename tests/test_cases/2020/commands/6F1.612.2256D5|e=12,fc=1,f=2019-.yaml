@@ -4,11 +4,26 @@ test_cases:
     X5_V_BEHIND_INJ_IGN: 12.8
   response: 612F1056256D53200
 - expected_values:
+    X5_V_BEHIND_INJ_IGN: 12.828
+  response: 612F1056256D5321C
+- expected_values:
     X5_V_BEHIND_INJ_IGN: 12.855
   response: 612F1056256D53237
+- expected_values:
+    X5_V_BEHIND_INJ_IGN: 12.883
+  response: 612F1056256D53253
+- expected_values:
+    X5_V_BEHIND_INJ_IGN: 12.91
+  response: 612F1056256D5326E
 - expected_values:
     X5_V_BEHIND_INJ_IGN: 12.965
   response: 612F1056256D532A5
 - expected_values:
     X5_V_BEHIND_INJ_IGN: 13.186
   response: 612F1056256D53382
+- expected_values:
+    X5_V_BEHIND_INJ_IGN: 13.242
+  response: 612F1056256D533BA
+- expected_values:
+    X5_V_BEHIND_INJ_IGN: 14.428
+  response: 612F1056256D5385C

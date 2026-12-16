@@ -7,8 +7,17 @@ test_cases:
     X5_INT_CAM_TIM_TGT_ANG: -58.91406
   response: 612F105624505E28B
 - expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -46.10938
+  response: 612F105624505E8F2
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -44.80469
+  response: 612F105624505E999
+- expected_values:
     X5_INT_CAM_TIM_TGT_ANG: -35.90625
   response: 612F105624505EE0C
 - expected_values:
     X5_INT_CAM_TIM_TGT_ANG: -34.40625
   response: 612F105624505EECC
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -29.71094
+  response: 612F105624505F125

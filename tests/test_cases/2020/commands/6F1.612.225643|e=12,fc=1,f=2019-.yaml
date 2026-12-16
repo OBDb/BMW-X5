@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_TQ_TQ_ADPT: 6
   response: 612F105625643003C
+- expected_values:
+    X5_TQ_TQ_ADPT: 7.1
+  response: 612F1056256430047

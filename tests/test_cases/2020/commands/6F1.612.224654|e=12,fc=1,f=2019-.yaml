@@ -10,11 +10,5 @@ test_cases:
     X5_RAW_ELEC_WASTEGATE: 1.26074
   response: 612F105624654050B
 - expected_values:
-    X5_RAW_ELEC_WASTEGATE: 1.28223
-  response: 612F1056246540521
-- expected_values:
-    X5_RAW_ELEC_WASTEGATE: 1.30469
-  response: 612F1056246540538
-- expected_values:
-    X5_RAW_ELEC_WASTEGATE: 17.20508
-  response: 612F10562465444D2
+    X5_RAW_ELEC_WASTEGATE: 17.05859
+  response: 612F105624654443C

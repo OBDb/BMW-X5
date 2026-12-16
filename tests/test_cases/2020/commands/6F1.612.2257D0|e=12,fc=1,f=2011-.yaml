@@ -7,11 +7,5 @@ test_cases:
     X5_FILTERED_P_DIFF: 8.98828
   response: 612F1056257D008FD
 - expected_values:
-    X5_FILTERED_P_DIFF: 9.10547
-  response: 612F1056257D0091B
-- expected_values:
-    X5_FILTERED_P_DIFF: -13.78516
-  response: 612F1056257D0F237
-- expected_values:
     X5_FILTERED_P_DIFF: -2.77344
   response: 612F1056257D0FD3A

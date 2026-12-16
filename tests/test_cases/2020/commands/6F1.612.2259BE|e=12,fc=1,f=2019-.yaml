@@ -1,6 +1,11 @@
 command_id: 6F1.612.2259BE|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X5_EXH_CAM_ANGULAR: 0
+  response: |-
+    612F110076259BE0000
+    612F1210000FFFFFFFF
+- expected_values:
     X5_EXH_CAM_ANGULAR: -0.85693
   response: |-
     612F110076259BEFFFF

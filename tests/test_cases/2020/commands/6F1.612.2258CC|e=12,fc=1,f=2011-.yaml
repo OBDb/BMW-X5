@@ -7,6 +7,9 @@ test_cases:
     X5_TQ_LOSS_MONITORING: 6.64673
   response: 612F1056258CC0882
 - expected_values:
+    X5_TQ_LOSS_MONITORING: 6.9519
+  response: 612F1056258CC08E6
+- expected_values:
     X5_TQ_LOSS_MONITORING: 7.0282
   response: 612F1056258CC08FF
 - expected_values:

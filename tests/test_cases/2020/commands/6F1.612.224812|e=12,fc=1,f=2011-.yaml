@@ -1,6 +1,9 @@
 command_id: 6F1.612.224812|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_VEH_LATERAL_ACCEL: 0.5625
+  response: 612F1056248120168
+- expected_values:
     X5_VEH_LATERAL_ACCEL: 1.07656
   response: 612F10562481202B1
 - expected_values:
@@ -10,8 +13,17 @@ test_cases:
     X5_VEH_LATERAL_ACCEL: 1.97656
   response: 612F10562481204F1
 - expected_values:
+    X5_VEH_LATERAL_ACCEL: -0.78281
+  response: 612F105624812FE0B
+- expected_values:
     X5_VEH_LATERAL_ACCEL: -0.59062
   response: 612F105624812FE86
 - expected_values:
+    X5_VEH_LATERAL_ACCEL: -0.2125
+  response: 612F105624812FF78
+- expected_values:
     X5_VEH_LATERAL_ACCEL: -0.12344
   response: 612F105624812FFB1
+- expected_values:
+    X5_VEH_LATERAL_ACCEL: -0.03906
+  response: 612F105624812FFE7

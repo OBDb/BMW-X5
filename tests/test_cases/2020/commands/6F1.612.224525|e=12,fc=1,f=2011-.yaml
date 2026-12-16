@@ -4,14 +4,29 @@ test_cases:
     X5_HOMOGENEOUS_FUEL_TGT_3: 0
   response: 612F1056245250000
 - expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_3: 8.07393
+  response: 612F105624525017D
+- expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_3: 8.32822
+  response: 612F1056245250189
+- expected_values:
     X5_HOMOGENEOUS_FUEL_TGT_3: 9.38779
   response: 612F10562452501BB
 - expected_values:
     X5_HOMOGENEOUS_FUEL_TGT_3: 11.04072
   response: 612F1056245250209
 - expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_3: 16.21143
+  response: 612F10562452502FD
+- expected_values:
     X5_HOMOGENEOUS_FUEL_TGT_3: 20.83115
   response: 612F10562452503D7
 - expected_values:
     X5_HOMOGENEOUS_FUEL_TGT_3: 26.97666
   response: 612F10562452504F9
+- expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_3: 27.52764
+  response: 612F1056245250513
+- expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_3: 32.78311
+  response: 612F105624525060B

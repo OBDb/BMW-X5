@@ -4,8 +4,20 @@ test_cases:
     X5_OIL_P_REGULATOR_D: 0.00082
   response: 612F105624423001B
 - expected_values:
+    X5_OIL_P_REGULATOR_D: 0.00427
+  response: 612F105624423008C
+- expected_values:
+    X5_OIL_P_REGULATOR_D: 0.01605
+  response: 612F105624423020E
+- expected_values:
+    X5_OIL_P_REGULATOR_D: -0.02795
+  response: 612F105624423FC6C
+- expected_values:
     X5_OIL_P_REGULATOR_D: -0.01804
   response: 612F105624423FDB1
+- expected_values:
+    X5_OIL_P_REGULATOR_D: -0.00684
+  response: 612F105624423FF20
 - expected_values:
     X5_OIL_P_REGULATOR_D: -0.00601
   response: 612F105624423FF3B

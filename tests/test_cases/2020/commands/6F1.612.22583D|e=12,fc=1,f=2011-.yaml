@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_OP_HOURS_CNT_12: 72822
   response: 612F10562583D2F69
+- expected_values:
+    X5_OP_HOURS_CNT_12: 72828
+  response: 612F10562583D2F6A

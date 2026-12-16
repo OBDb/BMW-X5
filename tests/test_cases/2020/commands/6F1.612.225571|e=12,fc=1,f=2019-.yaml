@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     X5_ADDITIONAL_ENERGY_T: 33
   response: 612F104625571A0
+- expected_values:
+    X5_ADDITIONAL_ENERGY_T: 34
+  response: 612F104625571A1
+- expected_values:
+    X5_ADDITIONAL_ENERGY_T: 35
+  response: 612F104625571A2

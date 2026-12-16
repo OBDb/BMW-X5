@@ -4,6 +4,9 @@ test_cases:
     X5_MIN_FROZEN_SUP_V: 12.5
   response: 612F1046259097D
 - expected_values:
+    X5_MIN_FROZEN_SUP_V: 12.6
+  response: 612F1046259097E
+- expected_values:
     X5_MIN_FROZEN_SUP_V: 12.7
   response: 612F1046259097F
 - expected_values:

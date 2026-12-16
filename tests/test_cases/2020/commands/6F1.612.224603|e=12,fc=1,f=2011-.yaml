@@ -4,14 +4,8 @@ test_cases:
     X5_INLET_VLV_LIFT_TGT: 0.355
   response: 612F1056246030163
 - expected_values:
-    X5_INLET_VLV_LIFT_TGT: 0.389
-  response: 612F1056246030185
-- expected_values:
-    X5_INLET_VLV_LIFT_TGT: 0.525
-  response: 612F105624603020D
-- expected_values:
-    X5_INLET_VLV_LIFT_TGT: 0.924
-  response: 612F105624603039C
+    X5_INLET_VLV_LIFT_TGT: 0.436
+  response: 612F10562460301B4
 - expected_values:
     X5_INLET_VLV_LIFT_TGT: 3.846
   response: 612F1056246030F06

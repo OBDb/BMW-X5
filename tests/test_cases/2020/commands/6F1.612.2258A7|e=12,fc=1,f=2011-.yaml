@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_SHUTDOWN_TIME_REL: 0
   response: 612F1056258A70000
+- expected_values:
+    X5_SHUTDOWN_TIME_REL: 48
+  response: 612F1056258A70030

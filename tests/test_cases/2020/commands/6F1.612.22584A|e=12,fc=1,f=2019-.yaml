@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X5_CURRENT_STAT_ELEC: 21219
   response: 612F10562584A52E3
+- expected_values:
+    X5_CURRENT_STAT_ELEC: 54269
+  response: 612F10562584AD3FD

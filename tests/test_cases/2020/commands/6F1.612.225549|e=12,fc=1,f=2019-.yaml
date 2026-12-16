@@ -4,17 +4,5 @@ test_cases:
     X5_ADDITIONAL_ENERGY_V: 2.58
   response: 612F1056255490A14
 - expected_values:
-    X5_ADDITIONAL_ENERGY_V: 2.604
-  response: 612F1056255490A2C
-- expected_values:
-    X5_ADDITIONAL_ENERGY_V: 2.63
-  response: 612F1056255490A46
-- expected_values:
-    X5_ADDITIONAL_ENERGY_V: 2.653
-  response: 612F1056255490A5D
-- expected_values:
-    X5_ADDITIONAL_ENERGY_V: 2.68
-  response: 612F1056255490A78
-- expected_values:
     X5_ADDITIONAL_ENERGY_V: 2.709
   response: 612F1056255490A95

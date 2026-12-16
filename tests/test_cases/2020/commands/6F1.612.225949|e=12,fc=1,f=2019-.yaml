@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     X5_FUEL_TANK_LEVEL_LEFT: 23
   response: 612F1046259492E
+- expected_values:
+    X5_FUEL_TANK_LEVEL_LEFT: 24.5
+  response: 612F10462594931
+- expected_values:
+    X5_FUEL_TANK_LEVEL_LEFT: 25
+  response: 612F10462594932
+- expected_values:
+    X5_FUEL_TANK_LEVEL_LEFT: 26
+  response: 612F10462594934
+- expected_values:
+    X5_FUEL_TANK_LEVEL_LEFT: 35
+  response: 612F10462594946

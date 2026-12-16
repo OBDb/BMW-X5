@@ -1,20 +1,11 @@
 command_id: 6F1.612.22588C|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_CERAMIC_T_WIDE_RANGE: -273
+  response: 612F10562588C0000
+- expected_values:
     X5_CERAMIC_T_WIDE_RANGE: 798.57657
   response: 612F10562588CB29F
 - expected_values:
-    X5_CERAMIC_T_WIDE_RANGE: 798.71719
-  response: 612F10562588CB2A5
-- expected_values:
-    X5_CERAMIC_T_WIDE_RANGE: 798.74063
-  response: 612F10562588CB2A6
-- expected_values:
-    X5_CERAMIC_T_WIDE_RANGE: 799.16251
-  response: 612F10562588CB2B8
-- expected_values:
-    X5_CERAMIC_T_WIDE_RANGE: 799.77188
-  response: 612F10562588CB2D2
-- expected_values:
-    X5_CERAMIC_T_WIDE_RANGE: 800.45157
-  response: 612F10562588CB2EF
+    X5_CERAMIC_T_WIDE_RANGE: 800.66251
+  response: 612F10562588CB2F8

@@ -10,8 +10,23 @@ test_cases:
     X5_CRANKCASE_DIFF_P_V: 2559.2
   response: 612F1056256DB31FC
 - expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2632.6
+  response: 612F1056256DB336B
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2702
+  response: 612F1056256DB34C6
+- expected_values:
     X5_CRANKCASE_DIFF_P_V: 2716.6
   response: 612F1056256DB350F
 - expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2747.2
+  response: 612F1056256DB35A8
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2776.6
+  response: 612F1056256DB363B
+- expected_values:
     X5_CRANKCASE_DIFF_P_V: 2834.6
   response: 612F1056256DB375D
+- expected_values:
+    X5_CRANKCASE_DIFF_P_V: 2909.8
+  response: 612F1056256DB38D5

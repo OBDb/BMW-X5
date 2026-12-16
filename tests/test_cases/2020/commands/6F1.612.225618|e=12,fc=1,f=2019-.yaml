@@ -4,11 +4,26 @@ test_cases:
     X5_FILTERED_FUEL_FLOW: 2.36
   response: 612F10562561800EC
 - expected_values:
+    X5_FILTERED_FUEL_FLOW: 2.69
+  response: 612F105625618010D
+- expected_values:
     X5_FILTERED_FUEL_FLOW: 3.42
   response: 612F1056256180156
 - expected_values:
+    X5_FILTERED_FUEL_FLOW: 4.5
+  response: 612F10562561801C2
+- expected_values:
     X5_FILTERED_FUEL_FLOW: 4.81
   response: 612F10562561801E1
+- expected_values:
+    X5_FILTERED_FUEL_FLOW: 4.89
+  response: 612F10562561801E9
+- expected_values:
+    X5_FILTERED_FUEL_FLOW: 5.16
+  response: 612F1056256180204
+- expected_values:
+    X5_FILTERED_FUEL_FLOW: 5.28
+  response: 612F1056256180210
 - expected_values:
     X5_FILTERED_FUEL_FLOW: 6.37
   response: 612F105625618027D

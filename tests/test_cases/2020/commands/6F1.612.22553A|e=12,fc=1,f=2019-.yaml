@@ -7,6 +7,9 @@ test_cases:
     X5_ACCEL_PRIMARY_AXIS: 0.042
   response: 612F10562553A002A
 - expected_values:
+    X5_ACCEL_PRIMARY_AXIS: 0.443
+  response: 612F10562553A01BB
+- expected_values:
     X5_ACCEL_PRIMARY_AXIS: 0.5
   response: 612F10562553A01F4
 - expected_values:
@@ -15,3 +18,15 @@ test_cases:
 - expected_values:
     X5_ACCEL_PRIMARY_AXIS: 1.17
   response: 612F10562553A0492
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: -1.648
+  response: 612F10562553AF990
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: -0.352
+  response: 612F10562553AFEA0
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: -0.291
+  response: 612F10562553AFEDD
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: -0.234
+  response: 612F10562553AFF16

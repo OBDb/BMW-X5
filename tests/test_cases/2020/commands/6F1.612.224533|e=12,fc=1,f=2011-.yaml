@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X5_INJ_MODE_3: 1
   response: 612F10462453301
+- expected_values:
+    X5_INJ_MODE_3: 6
+  response: 612F10462453306

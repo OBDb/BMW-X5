@@ -7,8 +7,14 @@ test_cases:
     X5_TERMINAL_V_ELEC: 13
   response: 612F1056258AC0514
 - expected_values:
+    X5_TERMINAL_V_ELEC: 13.1
+  response: 612F1056258AC051E
+- expected_values:
     X5_TERMINAL_V_ELEC: 13.2
   response: 612F1056258AC0528
+- expected_values:
+    X5_TERMINAL_V_ELEC: 13.6
+  response: 612F1056258AC0550
 - expected_values:
     X5_TERMINAL_V_ELEC: 14.4
   response: 612F1056258AC05A0

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_MAX_RAW_IAT: 39.26
   response: 612F1056255190C34
+- expected_values:
+    X5_MAX_RAW_IAT: 46.66
+  response: 612F1056255190C7E

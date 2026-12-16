@@ -4,17 +4,8 @@ test_cases:
     X5_REFERENCE_TQ_MIS: 0
   response: 612F1056257A00000
 - expected_values:
-    X5_REFERENCE_TQ_MIS: 0.00916
-  response: 612F1056257A00006
-- expected_values:
-    X5_REFERENCE_TQ_MIS: 2.03705
-  response: 612F1056257A00537
-- expected_values:
-    X5_REFERENCE_TQ_MIS: 4.85992
-  response: 612F1056257A00C71
-- expected_values:
-    X5_REFERENCE_TQ_MIS: 5.95398
-  response: 612F1056257A00F3E
+    X5_REFERENCE_TQ_MIS: 16.77856
+  response: 612F1056257A02AF4
 - expected_values:
     X5_REFERENCE_TQ_MIS: 31.09283
   response: 612F1056257A04F99

@@ -7,8 +7,23 @@ test_cases:
     X5_MACHINE_TGT_V: 13.019
   response: 612F10562589832DB
 - expected_values:
+    X5_MACHINE_TGT_V: 13.027
+  response: 612F10562589832E3
+- expected_values:
     X5_MACHINE_TGT_V: 13.075
   response: 612F1056258983313
+- expected_values:
+    X5_MACHINE_TGT_V: 13.19
+  response: 612F1056258983386
+- expected_values:
+    X5_MACHINE_TGT_V: 13.214
+  response: 612F105625898339E
+- expected_values:
+    X5_MACHINE_TGT_V: 13.27
+  response: 612F10562589833D6
+- expected_values:
+    X5_MACHINE_TGT_V: 13.576
+  response: 612F1056258983508
 - expected_values:
     X5_MACHINE_TGT_V: 15.173
   response: 612F1056258983B45

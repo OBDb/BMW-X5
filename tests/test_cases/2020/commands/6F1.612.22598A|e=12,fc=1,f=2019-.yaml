@@ -4,14 +4,26 @@ test_cases:
     X5_OUTPUT_CURRENT_ELEC: 0
   response: 612F10562598A0000
 - expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 13.125
+  response: 612F10562598A0069
+- expected_values:
     X5_OUTPUT_CURRENT_ELEC: 15.5
   response: 612F10562598A007C
 - expected_values:
     X5_OUTPUT_CURRENT_ELEC: 22
   response: 612F10562598A00B0
 - expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 34.125
+  response: 612F10562598A0111
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 58.375
+  response: 612F10562598A01D3
+- expected_values:
     X5_OUTPUT_CURRENT_ELEC: 82.125
   response: 612F10562598A0291
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 109.5
+  response: 612F10562598A036C
 - expected_values:
     X5_OUTPUT_CURRENT_ELEC: 254
   response: 612F10562598A07F0

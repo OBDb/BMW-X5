@@ -10,8 +10,23 @@ test_cases:
     X5_ACCEPTED_GEN_TQ: 16.8
   response: 612F10562461700A8
 - expected_values:
+    X5_ACCEPTED_GEN_TQ: 24
+  response: 612F10562461700F0
+- expected_values:
+    X5_ACCEPTED_GEN_TQ: 35
+  response: 612F105624617015E
+- expected_values:
     X5_ACCEPTED_GEN_TQ: 84.3
   response: 612F105624617034B
+- expected_values:
+    X5_ACCEPTED_GEN_TQ: 90.1
+  response: 612F1056246170385
+- expected_values:
+    X5_ACCEPTED_GEN_TQ: 153.1
+  response: 612F10562461705FB
+- expected_values:
+    X5_ACCEPTED_GEN_TQ: 225.7
+  response: 612F10562461708D1
 - expected_values:
     X5_ACCEPTED_GEN_TQ: 266
   response: 612F1056246170A64

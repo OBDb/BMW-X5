@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_SET_SPD_ELEC_WATER: 0
   response: 612F10462591000
+- expected_values:
+    X5_SET_SPD_ELEC_WATER: 133
+  response: 612F10462591085

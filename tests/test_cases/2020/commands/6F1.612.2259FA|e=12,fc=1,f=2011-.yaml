@@ -1,14 +1,32 @@
 command_id: 6F1.612.2259FA|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_ACT_IGN_ANG: 0
+  response: 612F1046259FA00
+- expected_values:
     X5_ACT_IGN_ANG: 1.5
   response: 612F1046259FA02
 - expected_values:
+    X5_ACT_IGN_ANG: 3.75
+  response: 612F1046259FA05
+- expected_values:
     X5_ACT_IGN_ANG: 11.25
   response: 612F1046259FA0F
+- expected_values:
+    X5_ACT_IGN_ANG: 14.25
+  response: 612F1046259FA13
+- expected_values:
+    X5_ACT_IGN_ANG: 16.5
+  response: 612F1046259FA16
+- expected_values:
+    X5_ACT_IGN_ANG: 18.75
+  response: 612F1046259FA19
 - expected_values:
     X5_ACT_IGN_ANG: 21
   response: 612F1046259FA1C
 - expected_values:
     X5_ACT_IGN_ANG: -16.5
   response: 612F1046259FAEA
+- expected_values:
+    X5_ACT_IGN_ANG: -4.5
+  response: 612F1046259FAFA

@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F1100762550F0000
     612F1210014FFFFFFFF
+- expected_values:
+    X5_SHUTDOWN_TIME_32_BIT: 2928
+  response: |-
+    612F1100762550F0000
+    612F1210B70FFFFFFFF

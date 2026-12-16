@@ -7,11 +7,26 @@ test_cases:
     X5_ROUGHLY_ESTIMATED_T: 315.86
   response: 612F1056255A51702
 - expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 348.66
+  response: 612F1056255A5184A
+- expected_values:
     X5_ROUGHLY_ESTIMATED_T: 421.06
   response: 612F1056255A51B1E
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 443.76
+  response: 612F1056255A51C01
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 566.76
+  response: 612F1056255A520CF
 - expected_values:
     X5_ROUGHLY_ESTIMATED_T: 689.96
   response: 612F1056255A5259F
 - expected_values:
     X5_ROUGHLY_ESTIMATED_T: 734.26
   response: 612F1056255A5275A
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 737.96
+  response: 612F1056255A5277F
+- expected_values:
+    X5_ROUGHLY_ESTIMATED_T: 859.06
+  response: 612F1056255A52C3A

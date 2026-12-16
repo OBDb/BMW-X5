@@ -1,6 +1,9 @@
 command_id: 6F1.612.22556F|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X5_ADDITIONAL_ENERGY: 49
+  response: 612F10462556F31
+- expected_values:
     X5_ADDITIONAL_ENERGY: 52
   response: 612F10462556F34
 - expected_values:
@@ -12,3 +15,9 @@ test_cases:
 - expected_values:
     X5_ADDITIONAL_ENERGY: 61
   response: 612F10462556F3D
+- expected_values:
+    X5_ADDITIONAL_ENERGY: 62
+  response: 612F10462556F3E
+- expected_values:
+    X5_ADDITIONAL_ENERGY: 63
+  response: 612F10462556F3F

@@ -4,17 +4,11 @@ test_cases:
     X5_INT_CAM_ADJUSTER_1: 40.16724
   response: 612F1056257FB336A
 - expected_values:
-    X5_INT_CAM_ADJUSTER_1: 41.8396
-  response: 612F1056257FB358E
-- expected_values:
     X5_INT_CAM_ADJUSTER_1: 42.99927
   response: 612F1056257FB370A
 - expected_values:
-    X5_INT_CAM_ADJUSTER_1: 44.11316
-  response: 612F1056257FB3877
+    X5_INT_CAM_ADJUSTER_1: 44.40613
+  response: 612F1056257FB38D7
 - expected_values:
-    X5_INT_CAM_ADJUSTER_1: 44.34204
-  response: 612F1056257FB38C2
-- expected_values:
-    X5_INT_CAM_ADJUSTER_1: 45.96252
-  response: 612F1056257FB3AD5
+    X5_INT_CAM_ADJUSTER_1: 45.66956
+  response: 612F1056257FB3A75

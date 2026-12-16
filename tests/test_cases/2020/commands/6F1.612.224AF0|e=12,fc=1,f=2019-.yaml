@@ -1,6 +1,9 @@
 command_id: 6F1.612.224AF0|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X5_T_BELOW_80_DEGREES: 28.6499
+  response: 612F105624AF04958
+- expected_values:
     X5_T_BELOW_80_DEGREES: 28.65143
   response: 612F105624AF04959
 - expected_values:

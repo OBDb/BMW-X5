@@ -1,8 +1,17 @@
 command_id: 6F1.612.2258D8|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_THROTTLE_VLV_ANG_TGT_ACT: 0.02441
+  response: 612F1056258D80001
+- expected_values:
     X5_THROTTLE_VLV_ANG_TGT_ACT: 0.21973
   response: 612F1056258D80009
+- expected_values:
+    X5_THROTTLE_VLV_ANG_TGT_ACT: -0.36621
+  response: 612F1056258D8FFF1
+- expected_values:
+    X5_THROTTLE_VLV_ANG_TGT_ACT: -0.3418
+  response: 612F1056258D8FFF2
 - expected_values:
     X5_THROTTLE_VLV_ANG_TGT_ACT: -0.31738
   response: 612F1056258D8FFF3

@@ -1,11 +1,26 @@
 command_id: 6F1.612.22580E|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_FIRING_ANG_CYL_1: 4.5
+  response: 612F10462580E06
+- expected_values:
+    X5_FIRING_ANG_CYL_1: 6.75
+  response: 612F10462580E09
+- expected_values:
+    X5_FIRING_ANG_CYL_1: 16.5
+  response: 612F10462580E16
+- expected_values:
     X5_FIRING_ANG_CYL_1: 19.5
   response: 612F10462580E1A
 - expected_values:
     X5_FIRING_ANG_CYL_1: 24.75
   response: 612F10462580E21
+- expected_values:
+    X5_FIRING_ANG_CYL_1: 33
+  response: 612F10462580E2C
+- expected_values:
+    X5_FIRING_ANG_CYL_1: -21.75
+  response: 612F10462580EE3
 - expected_values:
     X5_FIRING_ANG_CYL_1: -14.25
   response: 612F10462580EED
