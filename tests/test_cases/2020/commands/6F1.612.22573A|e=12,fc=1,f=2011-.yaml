@@ -1,0 +1,17 @@
+command_id: 6F1.612.22573A|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 0
+  response: 612F10562573A0000
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 6.46094
+  response: 612F10562573A0676
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 8.98438
+  response: 612F10562573A08FC
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 9.38672
+  response: 612F10562573A0963
+- expected_values:
+    X5_INT_MANIFOLD_TGT_P: 10.1875
+  response: 612F10562573A0A30

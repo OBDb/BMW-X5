@@ -1,0 +1,8 @@
+command_id: 6F1.612.224425|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OIL_SUMP_T: 84
+  response: 612F1056244250348
+- expected_values:
+    X5_OIL_SUMP_T: 85
+  response: 612F1056244250352

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22442A|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OIL_T_VALID: 1
+  response: 612F10462442A01

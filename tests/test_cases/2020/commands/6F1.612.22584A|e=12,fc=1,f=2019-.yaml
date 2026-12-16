@@ -1,0 +1,11 @@
+command_id: 6F1.612.22584A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_CURRENT_STAT_ELEC: 17123
+  response: 612F10562584A42E3
+- expected_values:
+    X5_CURRENT_STAT_ELEC: 17147
+  response: 612F10562584A42FB
+- expected_values:
+    X5_CURRENT_STAT_ELEC: 21219
+  response: 612F10562584A52E3

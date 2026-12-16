@@ -1,0 +1,20 @@
+command_id: 6F1.612.225572|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ADDITIONAL_ENERGY_STORAGE: -232.3
+  response: 612F1056255726DD9
+- expected_values:
+    X5_ADDITIONAL_ENERGY_STORAGE: -70.35
+  response: 612F1056255727A80
+- expected_values:
+    X5_ADDITIONAL_ENERGY_STORAGE: -8.9
+  response: 612F1056255727F4D
+- expected_values:
+    X5_ADDITIONAL_ENERGY_STORAGE: 32.65
+  response: 612F105625572828C
+- expected_values:
+    X5_ADDITIONAL_ENERGY_STORAGE: 33.4
+  response: 612F105625572829B
+- expected_values:
+    X5_ADDITIONAL_ENERGY_STORAGE: 33.9
+  response: 612F10562557282A5

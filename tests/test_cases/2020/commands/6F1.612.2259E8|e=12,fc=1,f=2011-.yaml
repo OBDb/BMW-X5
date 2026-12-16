@@ -1,0 +1,20 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_RAIL_P_SENS_V_MEAN: 2.14111
+  response: 612F1056259E81B68
+- expected_values:
+    X5_RAIL_P_SENS_V_MEAN: 2.22656
+  response: 612F1056259E81C80
+- expected_values:
+    X5_RAIL_P_SENS_V_MEAN: 2.58545
+  response: 612F1056259E82118
+- expected_values:
+    X5_RAIL_P_SENS_V_MEAN: 3.13721
+  response: 612F1056259E82828
+- expected_values:
+    X5_RAIL_P_SENS_V_MEAN: 3.6499
+  response: 612F1056259E82EB8
+- expected_values:
+    X5_RAIL_P_SENS_V_MEAN: 3.94409
+  response: 612F1056259E8327C

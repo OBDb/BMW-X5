@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257E1|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_REL_FUEL_MASS: 14.29688
+  response: 612F1056257E10131
+- expected_values:
+    X5_REL_FUEL_MASS: 14.71875
+  response: 612F1056257E1013A
+- expected_values:
+    X5_REL_FUEL_MASS: 23.48438
+  response: 612F1056257E101F5
+- expected_values:
+    X5_REL_FUEL_MASS: 36.23438
+  response: 612F1056257E10305
+- expected_values:
+    X5_REL_FUEL_MASS: 39
+  response: 612F1056257E10340
+- expected_values:
+    X5_REL_FUEL_MASS: 59.01562
+  response: 612F1056257E104EB

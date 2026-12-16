@@ -1,0 +1,5 @@
+command_id: 6F1.612.225457|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_KEY_REFILL_QTY: -12.7
+  response: 612F10462545701

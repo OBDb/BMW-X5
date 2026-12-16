@@ -1,0 +1,17 @@
+command_id: 6F1.612.224520|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 0
+  response: 612F1056245200000
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 3.40271
+  response: 612F10562452000DF
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 11.42883
+  response: 612F10562452002ED
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 34.62219
+  response: 612F10562452008DD
+- expected_values:
+    X5_EFFECTIVE_ENG_POWER: 52.79541
+  response: 612F1056245200D84

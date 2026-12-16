@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257AE|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 5.85938
+  response: 612F1056257AE0F00
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 8.59375
+  response: 612F1056257AE1600
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 19.92188
+  response: 612F1056257AE3300
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 33.20312
+  response: 612F1056257AE5500
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 33.59375
+  response: 612F1056257AE5600
+- expected_values:
+    X5_TGT_SPD_ELEC_FAN: 37.10938
+  response: 612F1056257AE5F00

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22586D|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_MAX_FROZEN_SUP_V: 12.8
+  response: 612F10462586D80
+- expected_values:
+    X5_MAX_FROZEN_SUP_V: 13.2
+  response: 612F10462586D84
+- expected_values:
+    X5_MAX_FROZEN_SUP_V: 14.5
+  response: 612F10462586D91

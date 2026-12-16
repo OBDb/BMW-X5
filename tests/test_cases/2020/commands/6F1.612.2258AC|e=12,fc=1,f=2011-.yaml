@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258AC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_TERMINAL_V_ELEC: 12.9
+  response: 612F1056258AC050A
+- expected_values:
+    X5_TERMINAL_V_ELEC: 13
+  response: 612F1056258AC0514
+- expected_values:
+    X5_TERMINAL_V_ELEC: 13.2
+  response: 612F1056258AC0528
+- expected_values:
+    X5_TERMINAL_V_ELEC: 14.4
+  response: 612F1056258AC05A0
+- expected_values:
+    X5_TERMINAL_V_ELEC: 14.6
+  response: 612F1056258AC05B4

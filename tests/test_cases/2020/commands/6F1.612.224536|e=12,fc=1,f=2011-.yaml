@@ -1,0 +1,20 @@
+command_id: 6F1.612.224536|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_CTRL_DIFF_BOOST_P_1: 0.075
+  response: 612F1056245360006
+- expected_values:
+    X5_CTRL_DIFF_BOOST_P_1: -16.6875
+  response: 612F105624536FAC9
+- expected_values:
+    X5_CTRL_DIFF_BOOST_P_1: -14.8875
+  response: 612F105624536FB59
+- expected_values:
+    X5_CTRL_DIFF_BOOST_P_1: -5.9
+  response: 612F105624536FE28
+- expected_values:
+    X5_CTRL_DIFF_BOOST_P_1: -4.45
+  response: 612F105624536FE9C
+- expected_values:
+    X5_CTRL_DIFF_BOOST_P_1: -0.0625
+  response: 612F105624536FFFB

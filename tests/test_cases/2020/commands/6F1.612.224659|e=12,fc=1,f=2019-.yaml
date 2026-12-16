@@ -1,0 +1,14 @@
+command_id: 6F1.612.224659|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ELEC_WASTEGATE_TGT: 0
+  response: 612F1056246590000
+- expected_values:
+    X5_ELEC_WASTEGATE_TGT: 0.00098
+  response: 612F1056246590001
+- expected_values:
+    X5_ELEC_WASTEGATE_TGT: 6.07617
+  response: 612F105624659184E
+- expected_values:
+    X5_ELEC_WASTEGATE_TGT: 16
+  response: 612F1056246594000

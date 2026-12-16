@@ -1,0 +1,17 @@
+command_id: 6F1.612.2256F0|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ST_CHG_ENERGY: 52
+  response: 612F1046256F034
+- expected_values:
+    X5_ST_CHG_ENERGY: 53
+  response: 612F1046256F035
+- expected_values:
+    X5_ST_CHG_ENERGY: 54
+  response: 612F1046256F036
+- expected_values:
+    X5_ST_CHG_ENERGY: 58
+  response: 612F1046256F03A
+- expected_values:
+    X5_ST_CHG_ENERGY: 61
+  response: 612F1046256F03D

@@ -1,0 +1,17 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_ROAD_LONGITUDINAL: -1.15
+  response: 612F10562480D04E9
+- expected_values:
+    X5_ROAD_LONGITUDINAL: -1.1
+  response: 612F10562480D04EA
+- expected_values:
+    X5_ROAD_LONGITUDINAL: 0.25
+  response: 612F10562480D0505
+- expected_values:
+    X5_ROAD_LONGITUDINAL: 0.95
+  response: 612F10562480D0513
+- expected_values:
+    X5_ROAD_LONGITUDINAL: 1.85
+  response: 612F10562480D0525

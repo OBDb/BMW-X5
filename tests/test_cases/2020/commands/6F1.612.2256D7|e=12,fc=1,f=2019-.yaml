@@ -1,0 +1,20 @@
+command_id: 6F1.612.2256D7|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_UNFILTERED_RAIL_P_ACT: 177.78
+  response: 612F1056256D722B9
+- expected_values:
+    X5_UNFILTERED_RAIL_P_ACT: 212.26
+  response: 612F1056256D72975
+- expected_values:
+    X5_UNFILTERED_RAIL_P_ACT: 218.94
+  response: 612F1056256D72AC3
+- expected_values:
+    X5_UNFILTERED_RAIL_P_ACT: 270.32
+  response: 612F1056256D734CC
+- expected_values:
+    X5_UNFILTERED_RAIL_P_ACT: 281.1
+  response: 612F1056256D736E7
+- expected_values:
+    X5_UNFILTERED_RAIL_P_ACT: 335.3
+  response: 612F1056256D7417D

@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258E8|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_FILTERED_SPARK_4: 1.018
+  response: 612F1056258E803FA
+- expected_values:
+    X5_FILTERED_SPARK_4: 1.428
+  response: 612F1056258E80594
+- expected_values:
+    X5_FILTERED_SPARK_4: 1.517
+  response: 612F1056258E805ED
+- expected_values:
+    X5_FILTERED_SPARK_4: 2.133
+  response: 612F1056258E80855
+- expected_values:
+    X5_FILTERED_SPARK_4: 2.56
+  response: 612F1056258E80A00

@@ -1,0 +1,17 @@
+command_id: 6F1.612.225518|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_MIN_RAW_IAT: 20.36
+  response: 612F1056255180B77
+- expected_values:
+    X5_MIN_RAW_IAT: 21.16
+  response: 612F1056255180B7F
+- expected_values:
+    X5_MIN_RAW_IAT: 21.66
+  response: 612F1056255180B84
+- expected_values:
+    X5_MIN_RAW_IAT: 24.86
+  response: 612F1056255180BA4
+- expected_values:
+    X5_MIN_RAW_IAT: 29.26
+  response: 612F1056255180BD0

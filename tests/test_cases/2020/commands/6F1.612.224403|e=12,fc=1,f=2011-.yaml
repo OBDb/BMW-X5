@@ -1,0 +1,32 @@
+command_id: 6F1.612.224403|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 443.71143
+  response: |-
+    612F110076244030037
+    612F12176C4FFFFFFFF
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 443.76685
+  response: |-
+    612F110076244030037
+    612F121788AFFFFFFFF
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 443.854
+  response: |-
+    612F110076244030037
+    612F1217B54FFFFFFFF
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 444.00427
+  response: |-
+    612F110076244030037
+    612F1218023FFFFFFFF
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 444.00989
+  response: |-
+    612F110076244030037
+    612F1218051FFFFFFFF
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 444.14478
+  response: |-
+    612F110076244030037
+    612F12184A2FFFFFFFF
