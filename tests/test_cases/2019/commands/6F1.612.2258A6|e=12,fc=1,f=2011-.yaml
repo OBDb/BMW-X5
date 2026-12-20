@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258A6|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_REL_ECCENTRIC_ANG: -229.7
+  response: 612F1056258A6F707
+- expected_values:
+    X5_REL_ECCENTRIC_ANG: -228.9
+  response: 612F1056258A6F70F
+- expected_values:
+    X5_REL_ECCENTRIC_ANG: -224.8
+  response: 612F1056258A6F738
+- expected_values:
+    X5_REL_ECCENTRIC_ANG: -224.2
+  response: 612F1056258A6F73E
+- expected_values:
+    X5_REL_ECCENTRIC_ANG: -220.4
+  response: 612F1056258A6F764
+- expected_values:
+    X5_REL_ECCENTRIC_ANG: -218.2
+  response: 612F1056258A6F77A

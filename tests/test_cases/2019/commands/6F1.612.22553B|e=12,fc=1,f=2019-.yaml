@@ -1,0 +1,17 @@
+command_id: 6F1.612.22553B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 360
+  response: 612F10562553B0168
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 802
+  response: 612F10562553B0322
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 981
+  response: 612F10562553B03D5
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 1550
+  response: 612F10562553B060E
+- expected_values:
+    X5_TGT_WHL_TQ_ACCEL: 3362
+  response: 612F10562553B0D22

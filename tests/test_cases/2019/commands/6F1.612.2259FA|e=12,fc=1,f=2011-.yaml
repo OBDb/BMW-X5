@@ -1,0 +1,20 @@
+command_id: 6F1.612.2259FA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_ACT_IGN_ANG: 0.75
+  response: 612F1046259FA01
+- expected_values:
+    X5_ACT_IGN_ANG: 1.5
+  response: 612F1046259FA02
+- expected_values:
+    X5_ACT_IGN_ANG: 3
+  response: 612F1046259FA04
+- expected_values:
+    X5_ACT_IGN_ANG: 18
+  response: 612F1046259FA18
+- expected_values:
+    X5_ACT_IGN_ANG: 25.5
+  response: 612F1046259FA22
+- expected_values:
+    X5_ACT_IGN_ANG: -6
+  response: 612F1046259FAF8

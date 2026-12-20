@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257FB|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_INT_CAM_ADJUSTER_1: 6.29883
+  response: 612F1056257FB0810
+- expected_values:
+    X5_INT_CAM_ADJUSTER_1: 39.93835
+  response: 612F1056257FB331F
+- expected_values:
+    X5_INT_CAM_ADJUSTER_1: 40.32288
+  response: 612F1056257FB339D
+- expected_values:
+    X5_INT_CAM_ADJUSTER_1: 41.12549
+  response: 612F1056257FB34A4
+- expected_values:
+    X5_INT_CAM_ADJUSTER_1: 41.13159
+  response: 612F1056257FB34A6
+- expected_values:
+    X5_INT_CAM_ADJUSTER_1: 42.46826
+  response: 612F1056257FB365C

@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AEC|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ENG_T_98_112_DEGREES: 91.67938
+  response: 612F105624AECEAB3
+- expected_values:
+    X5_ENG_T_98_112_DEGREES: 91.68091
+  response: 612F105624AECEAB4

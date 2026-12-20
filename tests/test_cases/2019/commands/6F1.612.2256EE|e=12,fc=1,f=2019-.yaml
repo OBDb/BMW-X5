@@ -1,0 +1,20 @@
+command_id: 6F1.612.2256EE|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_CURRENT_ENERGY: 0.4
+  response: 612F1056256EE0008
+- expected_values:
+    X5_CURRENT_ENERGY: 0.65
+  response: 612F1056256EE000D
+- expected_values:
+    X5_CURRENT_ENERGY: 5.8
+  response: 612F1056256EE0074
+- expected_values:
+    X5_CURRENT_ENERGY: 13.5
+  response: 612F1056256EE010E
+- expected_values:
+    X5_CURRENT_ENERGY: 20.5
+  response: 612F1056256EE019A
+- expected_values:
+    X5_CURRENT_ENERGY: -29.2
+  response: 612F1056256EEFDB8

@@ -1,0 +1,20 @@
+command_id: 6F1.612.22584C|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 3.77808
+  response: 612F10562584C0C17
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 3.78296
+  response: 612F10562584C0C1B
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 3.93555
+  response: 612F10562584C0C98
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 4.15771
+  response: 612F10562584C0D4E
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 4.15894
+  response: 612F10562584C0D4F
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 4.16992
+  response: 612F10562584C0D58

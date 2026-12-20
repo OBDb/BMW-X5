@@ -1,0 +1,17 @@
+command_id: 6F1.612.22594A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_FUEL_TANK_LEVEL: 23.5
+  response: 612F10462594A2F
+- expected_values:
+    X5_FUEL_TANK_LEVEL: 27
+  response: 612F10462594A36
+- expected_values:
+    X5_FUEL_TANK_LEVEL: 27.5
+  response: 612F10462594A37
+- expected_values:
+    X5_FUEL_TANK_LEVEL: 29
+  response: 612F10462594A3A
+- expected_values:
+    X5_FUEL_TANK_LEVEL: 31
+  response: 612F10462594A3E

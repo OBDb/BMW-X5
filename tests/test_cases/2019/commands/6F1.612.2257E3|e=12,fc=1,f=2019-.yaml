@@ -1,0 +1,17 @@
+command_id: 6F1.612.2257E3|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 1390
+  response: 612F1056257E3056E
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 1391
+  response: 612F1056257E3056F
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 1392
+  response: 612F1056257E30570
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 1393
+  response: 612F1056257E30571
+- expected_values:
+    X5_TIME_SINCE_LAST_REFUELING: 1394
+  response: 612F1056257E30572

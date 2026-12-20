@@ -1,0 +1,14 @@
+command_id: 6F1.612.2259A7|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_TERMINAL_V: 14.22
+  response: 612F1056259A7378C
+- expected_values:
+    X5_TERMINAL_V: 14.233
+  response: 612F1056259A73799
+- expected_values:
+    X5_TERMINAL_V: 14.236
+  response: 612F1056259A7379C
+- expected_values:
+    X5_TERMINAL_V: 14.27
+  response: 612F1056259A737BE

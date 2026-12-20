@@ -1,0 +1,11 @@
+command_id: 6F1.612.225421|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_V_REQUIREMENT_12V: 14.259
+  response: 612F10562542137B3
+- expected_values:
+    X5_V_REQUIREMENT_12V: 14.366
+  response: 612F105625421381E
+- expected_values:
+    X5_V_REQUIREMENT_12V: 14.4
+  response: 612F1056254213840

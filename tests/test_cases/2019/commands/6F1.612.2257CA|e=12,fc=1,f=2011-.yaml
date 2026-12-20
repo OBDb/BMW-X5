@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257CA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 94.91406
+  response: 612F1056257CA5EEA
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 95.53906
+  response: 612F1056257CA5F8A
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 96.48438
+  response: 612F1056257CA607C
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 96.64062
+  response: 612F1056257CA60A4
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 98.71875
+  response: 612F1056257CA62B8
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 102.02344
+  response: 612F1056257CA6606

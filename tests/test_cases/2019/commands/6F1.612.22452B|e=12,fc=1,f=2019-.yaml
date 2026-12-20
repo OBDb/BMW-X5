@@ -1,0 +1,20 @@
+command_id: 6F1.612.22452B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_TGT_INT_SPREAD: 71.1
+  response: 612F10562452B02C7
+- expected_values:
+    X5_TGT_INT_SPREAD: 76.7
+  response: 612F10562452B02FF
+- expected_values:
+    X5_TGT_INT_SPREAD: 81
+  response: 612F10562452B032A
+- expected_values:
+    X5_TGT_INT_SPREAD: 98.3
+  response: 612F10562452B03D7
+- expected_values:
+    X5_TGT_INT_SPREAD: 99.1
+  response: 612F10562452B03DF
+- expected_values:
+    X5_TGT_INT_SPREAD: 102.4
+  response: 612F10562452B0400

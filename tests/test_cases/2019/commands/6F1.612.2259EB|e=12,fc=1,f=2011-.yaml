@@ -1,0 +1,20 @@
+command_id: 6F1.612.2259EB|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_VSS_FRONT_OR_REAR: 0
+  response: 612F1056259EB0000
+- expected_values:
+    X5_VSS_FRONT_OR_REAR: 14.8125
+  response: 612F1056259EB0768
+- expected_values:
+    X5_VSS_FRONT_OR_REAR: 26.4375
+  response: 612F1056259EB0D38
+- expected_values:
+    X5_VSS_FRONT_OR_REAR: 68.28125
+  response: 612F1056259EB2224
+- expected_values:
+    X5_VSS_FRONT_OR_REAR: 78.625
+  response: 612F1056259EB2750
+- expected_values:
+    X5_VSS_FRONT_OR_REAR: 80.15625
+  response: 612F1056259EB2814

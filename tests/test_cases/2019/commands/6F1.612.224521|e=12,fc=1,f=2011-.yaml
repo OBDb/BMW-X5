@@ -1,0 +1,17 @@
+command_id: 6F1.612.224521|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_FUEL_MASS_FLOW: 1.7
+  response: 612F1056245210011
+- expected_values:
+    X5_FUEL_MASS_FLOW: 1.8
+  response: 612F1056245210012
+- expected_values:
+    X5_FUEL_MASS_FLOW: 5.7
+  response: 612F1056245210039
+- expected_values:
+    X5_FUEL_MASS_FLOW: 13.4
+  response: 612F1056245210086
+- expected_values:
+    X5_FUEL_MASS_FLOW: 14
+  response: 612F105624521008C

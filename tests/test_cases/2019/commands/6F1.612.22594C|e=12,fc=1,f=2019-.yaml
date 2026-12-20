@@ -1,0 +1,17 @@
+command_id: 6F1.612.22594C|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_FUEL_T_SENS_MODEL_OR: 66.76
+  response: 612F10562594C0D47
+- expected_values:
+    X5_FUEL_T_SENS_MODEL_OR: 67.46
+  response: 612F10562594C0D4E
+- expected_values:
+    X5_FUEL_T_SENS_MODEL_OR: 69.76
+  response: 612F10562594C0D65
+- expected_values:
+    X5_FUEL_T_SENS_MODEL_OR: 70.46
+  response: 612F10562594C0D6C
+- expected_values:
+    X5_FUEL_T_SENS_MODEL_OR: 71.26
+  response: 612F10562594C0D74

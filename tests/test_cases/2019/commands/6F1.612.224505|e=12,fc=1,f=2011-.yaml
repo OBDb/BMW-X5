@@ -1,0 +1,20 @@
+command_id: 6F1.612.224505|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -52.90625
+  response: 612F105624505E58C
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -48.90625
+  response: 612F105624505E78C
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -40.10156
+  response: 612F105624505EBF3
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -33.70312
+  response: 612F105624505EF26
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -28.90625
+  response: 612F105624505F18C
+- expected_values:
+    X5_INT_CAM_TIM_TGT_ANG: -23.30469
+  response: 612F105624505F459

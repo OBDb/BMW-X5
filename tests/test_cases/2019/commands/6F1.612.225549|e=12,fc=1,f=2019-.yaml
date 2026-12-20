@@ -1,0 +1,11 @@
+command_id: 6F1.612.225549|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ADDITIONAL_ENERGY_V: 2.863
+  response: 612F1056255490B2F
+- expected_values:
+    X5_ADDITIONAL_ENERGY_V: 2.874
+  response: 612F1056255490B3A
+- expected_values:
+    X5_ADDITIONAL_ENERGY_V: 2.876
+  response: 612F1056255490B3C
