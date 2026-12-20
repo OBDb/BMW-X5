@@ -1,0 +1,17 @@
+command_id: 6F1.612.2257D0|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_FILTERED_P_DIFF: 4.40234
+  response: 612F1056257D00467
+- expected_values:
+    X5_FILTERED_P_DIFF: 5.00781
+  response: 612F1056257D00502
+- expected_values:
+    X5_FILTERED_P_DIFF: 5.09375
+  response: 612F1056257D00518
+- expected_values:
+    X5_FILTERED_P_DIFF: 5.11719
+  response: 612F1056257D0051E
+- expected_values:
+    X5_FILTERED_P_DIFF: 6.3125
+  response: 612F1056257D00650

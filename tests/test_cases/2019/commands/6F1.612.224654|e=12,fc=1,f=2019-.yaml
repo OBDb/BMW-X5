@@ -1,0 +1,20 @@
+command_id: 6F1.612.224654|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_RAW_ELEC_WASTEGATE: 0.23438
+  response: 612F10562465400F0
+- expected_values:
+    X5_RAW_ELEC_WASTEGATE: 0.26367
+  response: 612F105624654010E
+- expected_values:
+    X5_RAW_ELEC_WASTEGATE: 0.27832
+  response: 612F105624654011D
+- expected_values:
+    X5_RAW_ELEC_WASTEGATE: 0.28516
+  response: 612F1056246540124
+- expected_values:
+    X5_RAW_ELEC_WASTEGATE: 0.9082
+  response: 612F10562465403A2
+- expected_values:
+    X5_RAW_ELEC_WASTEGATE: 0.95215
+  response: 612F10562465403CF

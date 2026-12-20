@@ -1,0 +1,20 @@
+command_id: 6F1.612.225531|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_COORDINATED_TGT_TQ: 180
+  response: 612F10562553100B4
+- expected_values:
+    X5_COORDINATED_TGT_TQ: 320
+  response: 612F1056255310140
+- expected_values:
+    X5_COORDINATED_TGT_TQ: 333
+  response: 612F105625531014D
+- expected_values:
+    X5_COORDINATED_TGT_TQ: 390
+  response: 612F1056255310186
+- expected_values:
+    X5_COORDINATED_TGT_TQ: 523
+  response: 612F105625531020B
+- expected_values:
+    X5_COORDINATED_TGT_TQ: -37
+  response: 612F105625531FFDB

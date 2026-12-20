@@ -1,0 +1,5 @@
+command_id: 6F1.612.225571|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ADDITIONAL_ENERGY_T: 31
+  response: 612F1046255719E

@@ -1,0 +1,20 @@
+command_id: 6F1.612.2256F6|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_CELL_V_CELL_5: 2.374
+  response: 612F1056256F60946
+- expected_values:
+    X5_CELL_V_CELL_5: 2.379
+  response: 612F1056256F6094B
+- expected_values:
+    X5_CELL_V_CELL_5: 2.383
+  response: 612F1056256F6094F
+- expected_values:
+    X5_CELL_V_CELL_5: 2.385
+  response: 612F1056256F60951
+- expected_values:
+    X5_CELL_V_CELL_5: 2.387
+  response: 612F1056256F60953
+- expected_values:
+    X5_CELL_V_CELL_5: 2.424
+  response: 612F1056256F60978

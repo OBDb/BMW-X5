@@ -1,0 +1,20 @@
+command_id: 6F1.612.22598A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 14.75
+  response: 612F10562598A0076
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 38.375
+  response: 612F10562598A0133
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 45.375
+  response: 612F10562598A016B
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 46.25
+  response: 612F10562598A0172
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 46.5
+  response: 612F10562598A0174
+- expected_values:
+    X5_OUTPUT_CURRENT_ELEC: 49.375
+  response: 612F10562598A018B

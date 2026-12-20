@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258CD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_V_BEHIND_VVT_MOTOR: 13.5
+  response: 612F1046258CD87
+- expected_values:
+    X5_V_BEHIND_VVT_MOTOR: 13.6
+  response: 612F1046258CD88
+- expected_values:
+    X5_V_BEHIND_VVT_MOTOR: 14.1
+  response: 612F1046258CD8D
+- expected_values:
+    X5_V_BEHIND_VVT_MOTOR: 14.2
+  response: 612F1046258CD8E

@@ -1,0 +1,20 @@
+command_id: 6F1.612.225616|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_T_DIFF_RESPECTIVE: -14.01
+  response: 612F105625616FA87
+- expected_values:
+    X5_T_DIFF_RESPECTIVE: -13.92
+  response: 612F105625616FA90
+- expected_values:
+    X5_T_DIFF_RESPECTIVE: -12.76
+  response: 612F105625616FB04
+- expected_values:
+    X5_T_DIFF_RESPECTIVE: -12.45
+  response: 612F105625616FB23
+- expected_values:
+    X5_T_DIFF_RESPECTIVE: -12.19
+  response: 612F105625616FB3D
+- expected_values:
+    X5_T_DIFF_RESPECTIVE: -12.07
+  response: 612F105625616FB49

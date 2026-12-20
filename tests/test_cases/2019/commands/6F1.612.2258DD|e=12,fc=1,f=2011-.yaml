@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258DD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_BOOST_P_RAW: 101.67188
+  response: 612F1056258DD32D6
+- expected_values:
+    X5_BOOST_P_RAW: 101.8125
+  response: 612F1056258DD32E8
+- expected_values:
+    X5_BOOST_P_RAW: 101.84375
+  response: 612F1056258DD32EC
+- expected_values:
+    X5_BOOST_P_RAW: 102.0625
+  response: 612F1056258DD3308
+- expected_values:
+    X5_BOOST_P_RAW: 108.14062
+  response: 612F1056258DD3612
+- expected_values:
+    X5_BOOST_P_RAW: 110.52344
+  response: 612F1056258DD3743

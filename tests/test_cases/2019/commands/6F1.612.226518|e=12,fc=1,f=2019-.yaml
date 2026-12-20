@@ -1,0 +1,8 @@
+command_id: 6F1.612.226518|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ELEC_FAN_TGT: 26.95
+  response: 612F1056265180A87
+- expected_values:
+    X5_ELEC_FAN_TGT: 30.46
+  response: 612F1056265180BE6
