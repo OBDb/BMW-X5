@@ -1,0 +1,8 @@
+command_id: 6F1.612.22583D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OP_HOURS_CNT_12: 48612
+  response: 612F10562583D1FA6
+- expected_values:
+    X5_OP_HOURS_CNT_12: 48618
+  response: 612F10562583D1FA7

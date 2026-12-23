@@ -1,0 +1,11 @@
+command_id: 6F1.612.225809|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_TOT_LAMBDA_ADPT_BANK_2: 0.96912
+  response: 612F1056258097C0B
+- expected_values:
+    X5_TOT_LAMBDA_ADPT_BANK_2: 0.98697
+  response: 612F1056258097E54
+- expected_values:
+    X5_TOT_LAMBDA_ADPT_BANK_2: 1.0293
+  response: 612F10562580983BF

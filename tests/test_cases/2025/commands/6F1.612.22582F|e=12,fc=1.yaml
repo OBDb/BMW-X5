@@ -1,0 +1,14 @@
+command_id: 6F1.612.22582F|e=12,fc=1
+test_cases:
+- expected_values:
+    X5_CAT_T: 370.15
+  response: 612F10562582F1921
+- expected_values:
+    X5_CAT_T: 380.35
+  response: 612F10562582F1987
+- expected_values:
+    X5_CAT_T: 380.45
+  response: 612F10562582F1988
+- expected_values:
+    X5_CAT_T: 465.25
+  response: 612F10562582F1CD8

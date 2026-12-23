@@ -1,0 +1,11 @@
+command_id: 6F1.612.225515|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ENG_T_FIRST_START: 53.96
+  response: 612F1056255150CC7
+- expected_values:
+    X5_ENG_T_FIRST_START: 84.26
+  response: 612F1056255150DF6
+- expected_values:
+    X5_ENG_T_FIRST_START: 84.76
+  response: 612F1056255150DFB

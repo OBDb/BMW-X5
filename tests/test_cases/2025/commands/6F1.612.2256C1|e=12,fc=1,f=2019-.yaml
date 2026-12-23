@@ -1,0 +1,14 @@
+command_id: 6F1.612.2256C1|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_TGT_RAIL_P_CTRL_56C1: 0
+  response: 612F1056256C10000
+- expected_values:
+    X5_TGT_RAIL_P_CTRL_56C1: 175
+  response: 612F1056256C1222E
+- expected_values:
+    X5_TGT_RAIL_P_CTRL_56C1: 175.18
+  response: 612F1056256C12237
+- expected_values:
+    X5_TGT_RAIL_P_CTRL_56C1: 176.7
+  response: 612F1056256C12283

@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257C3|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X5_OIL_TEMP_ALT: 105.1
+  response: 612F1056257C3041B
+- expected_values:
+    X5_OIL_TEMP_ALT: 105.2
+  response: 612F1056257C3041C
+- expected_values:
+    X5_OIL_TEMP_ALT: 105.5
+  response: 612F1056257C3041F
+- expected_values:
+    X5_OIL_TEMP_ALT: 125
+  response: 612F1056257C304E2

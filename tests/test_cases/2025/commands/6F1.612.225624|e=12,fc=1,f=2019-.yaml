@@ -1,0 +1,8 @@
+command_id: 6F1.612.225624|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_CURRENT_OUTPUT_IGN: 2.25
+  response: 612F10462562403
+- expected_values:
+    X5_CURRENT_OUTPUT_IGN: 12.75
+  response: 612F10462562411

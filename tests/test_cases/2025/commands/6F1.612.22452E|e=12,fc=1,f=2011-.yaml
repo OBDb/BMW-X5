@@ -1,0 +1,26 @@
+command_id: 6F1.612.22452E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_ACT_INT_SPREAD: 104.6
+  response: 612F10562452E0416
+- expected_values:
+    X5_ACT_INT_SPREAD: 104.8
+  response: 612F10562452E0418
+- expected_values:
+    X5_ACT_INT_SPREAD: 105.2
+  response: 612F10562452E041C
+- expected_values:
+    X5_ACT_INT_SPREAD: 105.4
+  response: 612F10562452E041E
+- expected_values:
+    X5_ACT_INT_SPREAD: 105.6
+  response: 612F10562452E0420
+- expected_values:
+    X5_ACT_INT_SPREAD: 105.7
+  response: 612F10562452E0421
+- expected_values:
+    X5_ACT_INT_SPREAD: 105.8
+  response: 612F10562452E0422
+- expected_values:
+    X5_ACT_INT_SPREAD: 125
+  response: 612F10562452E04E2
