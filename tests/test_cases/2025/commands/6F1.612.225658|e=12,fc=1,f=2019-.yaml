@@ -1,0 +1,17 @@
+command_id: 6F1.612.225658|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 174.74
+  response: 612F1056256582221
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 175.44
+  response: 612F1056256582244
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 176.7
+  response: 612F1056256582283
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 188.44
+  response: 612F10562565824CE
+- expected_values:
+    X5_FILTERED_RAIL_P_ACT_P: 190.48
+  response: 612F1056256582534

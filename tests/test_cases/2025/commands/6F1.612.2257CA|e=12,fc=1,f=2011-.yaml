@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257CA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 88.34375
+  response: 612F1056257CA5858
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 88.46875
+  response: 612F1056257CA5878
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 88.82812
+  response: 612F1056257CA58D4
+- expected_values:
+    X5_INT_MANIFOLD_P_P: 100.07812
+  response: 612F1056257CA6414

@@ -4,8 +4,8 @@ test_cases:
     X5_LAMBDA_SETPOINT: 0.90137
   response: 612F1056258160E6C
 - expected_values:
-    X5_LAMBDA_SETPOINT: 0.99976
-  response: 612F1056258160FFF
+    X5_LAMBDA_SETPOINT: 0.93726
+  response: 612F1056258160EFF
 - expected_values:
     X5_LAMBDA_SETPOINT: 1
   response: 612F1056258161000

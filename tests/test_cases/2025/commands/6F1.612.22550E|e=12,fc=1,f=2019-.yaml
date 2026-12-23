@@ -1,0 +1,27 @@
+command_id: 6F1.612.22550E|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_INJ_CNT_CURRENT: 110543398
+  response: |-
+    612F1100762550E0696
+    612F121C226
+- expected_values:
+    X5_INJ_CNT_CURRENT: 110544708
+  response: |-
+    612F1100762550E0696
+    612F121C744
+- expected_values:
+    X5_INJ_CNT_CURRENT: 110549998
+  response: |-
+    612F1100762550E0696
+    612F121DBEE
+- expected_values:
+    X5_INJ_CNT_CURRENT: 110550630
+  response: |-
+    612F1100762550E0696
+    612F121DE66
+- expected_values:
+    X5_INJ_CNT_CURRENT: 110552764
+  response: |-
+    612F1100762550E0696
+    612F121E6BC

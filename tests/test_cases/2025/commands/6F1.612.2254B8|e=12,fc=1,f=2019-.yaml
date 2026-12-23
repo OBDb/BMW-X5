@@ -1,0 +1,5 @@
+command_id: 6F1.612.2254B8|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_MEAS_T_AFTER_GPF: -0.04
+  response: 612F1056254B80AAB

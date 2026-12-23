@@ -1,0 +1,8 @@
+command_id: 6F1.612.22592E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_ENG_STOP_POS: 150.00732
+  response: 612F10562592E1AAB
+- expected_values:
+    X5_ENG_STOP_POS: 168.00293
+  response: 612F10562592E1DDE

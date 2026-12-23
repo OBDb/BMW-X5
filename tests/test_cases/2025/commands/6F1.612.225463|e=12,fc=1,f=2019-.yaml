@@ -1,0 +1,23 @@
+command_id: 6F1.612.225463|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_LOW_FUEL_P_SENS_RAW_P: 324
+  response: 612F1056254630CA8
+- expected_values:
+    X5_LOW_FUEL_P_SENS_RAW_P: 347.6
+  response: 612F1056254630D94
+- expected_values:
+    X5_LOW_FUEL_P_SENS_RAW_P: 376.4
+  response: 612F1056254630EB4
+- expected_values:
+    X5_LOW_FUEL_P_SENS_RAW_P: 380.3
+  response: 612F1056254630EDB
+- expected_values:
+    X5_LOW_FUEL_P_SENS_RAW_P: 391.1
+  response: 612F1056254630F47
+- expected_values:
+    X5_LOW_FUEL_P_SENS_RAW_P: 507.2
+  response: 612F10562546313D0
+- expected_values:
+    X5_LOW_FUEL_P_SENS_RAW_P: 521.8
+  response: 612F1056254631462

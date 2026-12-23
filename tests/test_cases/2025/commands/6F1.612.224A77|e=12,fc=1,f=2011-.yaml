@@ -1,0 +1,20 @@
+command_id: 6F1.612.224A77|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OUTPUT_DUTY_TANK: 0
+  response: 612F105624A770000
+- expected_values:
+    X5_OUTPUT_DUTY_TANK: 3.78723
+  response: 612F105624A7709B2
+- expected_values:
+    X5_OUTPUT_DUTY_TANK: 7.547
+  response: 612F105624A771352
+- expected_values:
+    X5_OUTPUT_DUTY_TANK: 12.19482
+  response: 612F105624A771F38
+- expected_values:
+    X5_OUTPUT_DUTY_TANK: 12.41608
+  response: 612F105624A771FC9
+- expected_values:
+    X5_OUTPUT_DUTY_TANK: 12.44354
+  response: 612F105624A771FDB

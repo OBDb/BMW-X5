@@ -1,0 +1,20 @@
+command_id: 6F1.612.224807|e=12,fc=1
+test_cases:
+- expected_values:
+    X5_RPM: 0
+  response: 612F1056248070000
+- expected_values:
+    X5_RPM: 713
+  response: 612F1056248070592
+- expected_values:
+    X5_RPM: 713.5
+  response: 612F1056248070593
+- expected_values:
+    X5_RPM: 715.5
+  response: 612F1056248070597
+- expected_values:
+    X5_RPM: 716
+  response: 612F1056248070598
+- expected_values:
+    X5_RPM: 718.5
+  response: 612F105624807059D

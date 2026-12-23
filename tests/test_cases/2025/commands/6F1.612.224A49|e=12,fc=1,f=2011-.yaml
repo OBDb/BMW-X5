@@ -1,0 +1,8 @@
+command_id: 6F1.612.224A49|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OUTPUT_IGN_ANG_0: 2.8
+  response: 612F105624A49001C
+- expected_values:
+    X5_OUTPUT_IGN_ANG_0: 13
+  response: 612F105624A490082

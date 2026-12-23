@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257D2|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_EJECTOR_PMP_P_RAW: 0
+  response: 612F1056257D20000
+- expected_values:
+    X5_EJECTOR_PMP_P_RAW: 91.14062
+  response: 612F1056257D25B24
+- expected_values:
+    X5_EJECTOR_PMP_P_RAW: 91.30469
+  response: 612F1056257D25B4E
+- expected_values:
+    X5_EJECTOR_PMP_P_RAW: 92.08594
+  response: 612F1056257D25C16

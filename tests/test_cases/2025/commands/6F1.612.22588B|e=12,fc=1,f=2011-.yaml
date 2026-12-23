@@ -1,0 +1,14 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_TIME_AFTER_START: 0
+  response: 612F10562588B0000
+- expected_values:
+    X5_TIME_AFTER_START: 162.08
+  response: 612F10562588B3F50
+- expected_values:
+    X5_TIME_AFTER_START: 410.31
+  response: 612F10562588BA047
+- expected_values:
+    X5_TIME_AFTER_START: 498.12
+  response: 612F10562588BC294

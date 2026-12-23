@@ -1,0 +1,11 @@
+command_id: 6F1.612.225514|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 15.96
+  response: 612F1056255140B4B
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 16.96
+  response: 612F1056255140B55
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 18.46
+  response: 612F1056255140B64

@@ -1,0 +1,5 @@
+command_id: 6F1.612.225517|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_MIN_ENG_T_REACHED: 53.96
+  response: 612F1056255170CC7
