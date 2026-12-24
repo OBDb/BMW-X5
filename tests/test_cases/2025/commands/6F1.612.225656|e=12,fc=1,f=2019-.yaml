@@ -4,6 +4,9 @@ test_cases:
     X5_FUEL_VOLUME_FLOW: 0
   response: 612F1056256560000
 - expected_values:
+    X5_FUEL_VOLUME_FLOW: 0.36952
+  response: 612F1056256560136
+- expected_values:
     X5_FUEL_VOLUME_FLOW: 0.44819
   response: 612F1056256560178
 - expected_values:
@@ -15,3 +18,9 @@ test_cases:
 - expected_values:
     X5_FUEL_VOLUME_FLOW: 0.54355
   response: 612F10562565601C8
+- expected_values:
+    X5_FUEL_VOLUME_FLOW: 0.69136
+  response: 612F1056256560244
+- expected_values:
+    X5_FUEL_VOLUME_FLOW: 4.03611
+  response: 612F1056256560D3A

@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     X5_ENG_STOP_POS: 168.00293
   response: 612F10562592E1DDE
+- expected_values:
+    X5_ENG_STOP_POS: 360
+  response: 612F10562592E4000
+- expected_values:
+    X5_ENG_STOP_POS: 444.00146
+  response: 612F10562592E4EEF
+- expected_values:
+    X5_ENG_STOP_POS: 528.00293
+  response: 612F10562592E5DDE

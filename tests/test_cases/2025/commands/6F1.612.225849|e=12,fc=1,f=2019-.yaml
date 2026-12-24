@@ -1,14 +1,11 @@
 command_id: 6F1.612.225849|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
-    X5_LAMBDA_PROBE_V: 0.65918
-  response: 612F1056258490087
+    X5_LAMBDA_PROBE_V: 0.64453
+  response: 612F1056258490084
 - expected_values:
-    X5_LAMBDA_PROBE_V: 0.80566
-  response: 612F10562584900A5
+    X5_LAMBDA_PROBE_V: 1.00586
+  response: 612F10562584900CE
 - expected_values:
-    X5_LAMBDA_PROBE_V: 0.81055
-  response: 612F10562584900A6
-- expected_values:
-    X5_LAMBDA_PROBE_V: 1.60156
-  response: 612F1056258490148
+    X5_LAMBDA_PROBE_V: 1.54297
+  response: 612F105625849013C

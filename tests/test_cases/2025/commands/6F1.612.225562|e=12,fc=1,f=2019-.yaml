@@ -16,5 +16,11 @@ test_cases:
     X5_TGT_ECCENTRIC_ANG: 19.4
   response: 612F10562556200C2
 - expected_values:
+    X5_TGT_ECCENTRIC_ANG: 22.5
+  response: 612F10562556200E1
+- expected_values:
+    X5_TGT_ECCENTRIC_ANG: 84.7
+  response: 612F105625562034F
+- expected_values:
     X5_TGT_ECCENTRIC_ANG: 174
   response: 612F10562556206CC

@@ -10,5 +10,11 @@ test_cases:
     X5_NORM_HEATING_OUTPUT: 0.7
   response: 612F10462582946
 - expected_values:
+    X5_NORM_HEATING_OUTPUT: 0.71
+  response: 612F10462582947
+- expected_values:
     X5_NORM_HEATING_OUTPUT: 0.73
   response: 612F10462582949
+- expected_values:
+    X5_NORM_HEATING_OUTPUT: 0.74
+  response: 612F1046258294A

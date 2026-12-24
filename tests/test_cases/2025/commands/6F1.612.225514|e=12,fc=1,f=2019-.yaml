@@ -1,6 +1,24 @@
 command_id: 6F1.612.225514|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X5_AAT_PHYSICAL_RAW: 4.46
+  response: 612F1056255140AD8
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 4.96
+  response: 612F1056255140ADD
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 5.46
+  response: 612F1056255140AE2
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 5.96
+  response: 612F1056255140AE7
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 6.46
+  response: 612F1056255140AEC
+- expected_values:
+    X5_AAT_PHYSICAL_RAW: 8.96
+  response: 612F1056255140B05
+- expected_values:
     X5_AAT_PHYSICAL_RAW: 15.96
   response: 612F1056255140B4B
 - expected_values:

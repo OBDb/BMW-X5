@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_QUALITY_LONGITUDINAL: 2
   response: 612F10462480E02
+- expected_values:
+    X5_QUALITY_LONGITUDINAL: 14
+  response: 612F10462480E0E

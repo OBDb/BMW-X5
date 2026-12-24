@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     X5_CURRENT_BRAKE_P: 0
   response: 612F1046258B700
+- expected_values:
+    X5_CURRENT_BRAKE_P: 1
+  response: 612F1046258B70A
+- expected_values:
+    X5_CURRENT_BRAKE_P: 3.3
+  response: 612F1046258B721

@@ -7,8 +7,17 @@ test_cases:
     X5_EJECTOR_PMP_P_RAW: 91.14062
   response: 612F1056257D25B24
 - expected_values:
+    X5_EJECTOR_PMP_P_RAW: 91.29688
+  response: 612F1056257D25B4C
+- expected_values:
     X5_EJECTOR_PMP_P_RAW: 91.30469
   response: 612F1056257D25B4E
 - expected_values:
     X5_EJECTOR_PMP_P_RAW: 92.08594
   response: 612F1056257D25C16
+- expected_values:
+    X5_EJECTOR_PMP_P_RAW: 94.10938
+  response: 612F1056257D25E1C
+- expected_values:
+    X5_EJECTOR_PMP_P_RAW: 98.76172
+  response: 612F1056257D262C3

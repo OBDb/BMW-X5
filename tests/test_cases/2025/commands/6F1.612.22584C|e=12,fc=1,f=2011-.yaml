@@ -4,6 +4,15 @@ test_cases:
     X5_V_THROTTLE_VLV_2: 4.18213
   response: 612F10562584C0D62
 - expected_values:
+    X5_V_THROTTLE_VLV_2: 4.18335
+  response: 612F10562584C0D63
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 4.27368
+  response: 612F10562584C0DAD
+- expected_values:
+    X5_V_THROTTLE_VLV_2: 4.31274
+  response: 612F10562584C0DCD
+- expected_values:
     X5_V_THROTTLE_VLV_2: 4.34448
   response: 612F10562584C0DE7
 - expected_values:

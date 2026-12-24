@@ -1,6 +1,9 @@
 command_id: 6F1.612.2258DC|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_INTERVAL_CNT: 1427
+  response: 612F1056258DC0593
+- expected_values:
     X5_INTERVAL_CNT: 1698
   response: 612F1056258DC06A2
 - expected_values:
@@ -9,3 +12,6 @@ test_cases:
 - expected_values:
     X5_INTERVAL_CNT: 1891
   response: 612F1056258DC0763
+- expected_values:
+    X5_INTERVAL_CNT: 2336
+  response: 612F1056258DC0920

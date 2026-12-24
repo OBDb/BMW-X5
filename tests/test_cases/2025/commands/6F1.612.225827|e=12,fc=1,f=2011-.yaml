@@ -7,6 +7,12 @@ test_cases:
     X5_DUTY_LAMBDA_PROBE: 25.06714
   response: 612F1056258272016
 - expected_values:
+    X5_DUTY_LAMBDA_PROBE: 25.45166
+  response: 612F1056258272094
+- expected_values:
+    X5_DUTY_LAMBDA_PROBE: 25.76294
+  response: 612F10562582720FA
+- expected_values:
     X5_DUTY_LAMBDA_PROBE: 25.83923
   response: 612F1056258272113
 - expected_values:

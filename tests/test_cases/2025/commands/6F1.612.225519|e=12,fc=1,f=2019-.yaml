@@ -1,5 +1,14 @@
 command_id: 6F1.612.225519|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X5_MAX_RAW_IAT: 35.16
+  response: 612F1056255190C0B
+- expected_values:
     X5_MAX_RAW_IAT: 37.86
   response: 612F1056255190C26
+- expected_values:
+    X5_MAX_RAW_IAT: 40.16
+  response: 612F1056255190C3D
+- expected_values:
+    X5_MAX_RAW_IAT: 42.56
+  response: 612F1056255190C55

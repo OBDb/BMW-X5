@@ -11,16 +11,6 @@ test_cases:
     612F11007624A380000
     612F121CB7E
 - expected_values:
-    X5_NORM_KNOCK_CTRL_2: 0.04025
-  response: |-
-    612F11007624A380000
-    612F121CE18
-- expected_values:
-    X5_NORM_KNOCK_CTRL_2: 0.04038
-  response: |-
-    612F11007624A380000
-    612F121CEC6
-- expected_values:
     X5_NORM_KNOCK_CTRL_2: 0.04049
   response: |-
     612F11007624A380000
@@ -31,12 +21,17 @@ test_cases:
     612F11007624A380000
     612F121D9F0
 - expected_values:
-    X5_NORM_KNOCK_CTRL_2: 0.04414
-  response: |-
-    612F11007624A380000
-    612F121E200
-- expected_values:
     X5_NORM_KNOCK_CTRL_2: 0.04706
   response: |-
     612F11007624A380000
     612F121F0F3
+- expected_values:
+    X5_NORM_KNOCK_CTRL_2: 0.05131
+  response: |-
+    612F11007624A380001
+    612F12106B5
+- expected_values:
+    X5_NORM_KNOCK_CTRL_2: 0.11309
+  response: |-
+    612F11007624A380002
+    612F121430E

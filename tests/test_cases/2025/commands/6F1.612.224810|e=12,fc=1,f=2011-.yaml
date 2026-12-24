@@ -1,6 +1,12 @@
 command_id: 6F1.612.224810|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_ROAD_CROSS_SLOPE: -1.65
+  response: 612F10562481004DF
+- expected_values:
+    X5_ROAD_CROSS_SLOPE: -1.4
+  response: 612F10562481004E4
+- expected_values:
     X5_ROAD_CROSS_SLOPE: -1.35
   response: 612F10562481004E5
 - expected_values:
@@ -10,5 +16,14 @@ test_cases:
     X5_ROAD_CROSS_SLOPE: -1.25
   response: 612F10562481004E7
 - expected_values:
+    X5_ROAD_CROSS_SLOPE: -1.05
+  response: 612F10562481004EB
+- expected_values:
+    X5_ROAD_CROSS_SLOPE: -1
+  response: 612F10562481004EC
+- expected_values:
     X5_ROAD_CROSS_SLOPE: -0.95
   response: 612F10562481004ED
+- expected_values:
+    X5_ROAD_CROSS_SLOPE: -0.3
+  response: 612F10562481004FA

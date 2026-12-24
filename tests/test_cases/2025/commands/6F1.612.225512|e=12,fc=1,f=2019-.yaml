@@ -1,5 +1,11 @@
 command_id: 6F1.612.225512|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X5_AAT_12: 3
+  response: 612F10462551256
+- expected_values:
     X5_AAT_12: 5.5
   response: 612F1046255125B
+- expected_values:
+    X5_AAT_12: 6.5
+  response: 612F1046255125D

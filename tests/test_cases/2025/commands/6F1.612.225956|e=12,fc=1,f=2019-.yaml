@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     X5_P_DIFF_EJECTOR_PMP: -8.68359
   response: 612F105625956F751
+- expected_values:
+    X5_P_DIFF_EJECTOR_PMP: -8.41797
+  response: 612F105625956F795
+- expected_values:
+    X5_P_DIFF_EJECTOR_PMP: -5.65234
+  response: 612F105625956FA59

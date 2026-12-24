@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     X5_RAW_OIL_LEVEL: 112
   response: 612F10462442C70
+- expected_values:
+    X5_RAW_OIL_LEVEL: 114
+  response: 612F10462442C72
+- expected_values:
+    X5_RAW_OIL_LEVEL: 115
+  response: 612F10462442C73
+- expected_values:
+    X5_RAW_OIL_LEVEL: 118
+  response: 612F10462442C76

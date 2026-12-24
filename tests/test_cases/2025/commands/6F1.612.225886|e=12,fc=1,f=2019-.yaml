@@ -6,6 +6,16 @@ test_cases:
     612F110076258860001
     612F1216070
 - expected_values:
+    X5_KNOCK_V_CYL_3: 0.07396
+  response: |-
+    612F110076258860001
+    612F1217AB8
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.07424
+  response: |-
+    612F110076258860001
+    612F1217C1D
+- expected_values:
     X5_KNOCK_V_CYL_3: 0.07515
   response: |-
     612F110076258860001
@@ -20,3 +30,8 @@ test_cases:
   response: |-
     612F110076258860001
     612F121ACF1
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.08385
+  response: |-
+    612F110076258860001
+    612F121AD56
