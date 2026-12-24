@@ -1,6 +1,12 @@
 command_id: 6F1.612.224A9D|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_MULTIPLICATIVE: 1.00003
+  response: 612F105624A9D8000
+- expected_values:
+    X5_MULTIPLICATIVE: 1.0069
+  response: 612F105624A9D80E1
+- expected_values:
     X5_MULTIPLICATIVE: 1.01352
   response: 612F105624A9D81BA
 - expected_values:

@@ -1,26 +1,11 @@
 command_id: 6F1.612.224A2D|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X5_INT_MAP_MEAS: 88.22656
-  response: 612F105624A2D2C1D
+    X5_INT_MAP_MEAS: 87.90625
+  response: 612F105624A2D2BF4
 - expected_values:
-    X5_INT_MAP_MEAS: 88.49219
-  response: 612F105624A2D2C3F
+    X5_INT_MAP_MEAS: 99.96094
+  response: 612F105624A2D31FB
 - expected_values:
-    X5_INT_MAP_MEAS: 88.52344
-  response: 612F105624A2D2C43
-- expected_values:
-    X5_INT_MAP_MEAS: 88.53125
-  response: 612F105624A2D2C44
-- expected_values:
-    X5_INT_MAP_MEAS: 88.59375
-  response: 612F105624A2D2C4C
-- expected_values:
-    X5_INT_MAP_MEAS: 88.61719
-  response: 612F105624A2D2C4F
-- expected_values:
-    X5_INT_MAP_MEAS: 88.75781
-  response: 612F105624A2D2C61
-- expected_values:
-    X5_INT_MAP_MEAS: 100.07812
-  response: 612F105624A2D320A
+    X5_INT_MAP_MEAS: 100.00781
+  response: 612F105624A2D3201

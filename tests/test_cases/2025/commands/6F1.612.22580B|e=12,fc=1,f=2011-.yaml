@@ -7,6 +7,12 @@ test_cases:
     X5_INT_MAP: 88.10938
   response: 612F10562580B581C
 - expected_values:
+    X5_INT_MAP: 88.39844
+  response: 612F10562580B5866
+- expected_values:
+    X5_INT_MAP: 88.5
+  response: 612F10562580B5880
+- expected_values:
     X5_INT_MAP: 88.82422
   response: 612F10562580B58D3
 - expected_values:

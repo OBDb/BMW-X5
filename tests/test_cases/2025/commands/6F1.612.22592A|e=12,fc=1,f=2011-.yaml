@@ -10,5 +10,11 @@ test_cases:
     X5_RPM_HIRES: 716
   response: 612F10562592A0598
 - expected_values:
+    X5_RPM_HIRES: 716.5
+  response: 612F10562592A0599
+- expected_values:
     X5_RPM_HIRES: 717
   response: 612F10562592A059A
+- expected_values:
+    X5_RPM_HIRES: 1112
+  response: 612F10562592A08B0

@@ -10,6 +10,15 @@ test_cases:
     X5_CYL_SPECIFIC_ANGULAR_6: 0.625
   response: 612F105624B55000A
 - expected_values:
+    X5_CYL_SPECIFIC_ANGULAR_6: 1.75
+  response: 612F105624B55001C
+- expected_values:
+    X5_CYL_SPECIFIC_ANGULAR_6: 2.3125
+  response: 612F105624B550025
+- expected_values:
+    X5_CYL_SPECIFIC_ANGULAR_6: -3.8125
+  response: 612F105624B55FFC3
+- expected_values:
     X5_CYL_SPECIFIC_ANGULAR_6: -3.4375
   response: 612F105624B55FFC9
 - expected_values:

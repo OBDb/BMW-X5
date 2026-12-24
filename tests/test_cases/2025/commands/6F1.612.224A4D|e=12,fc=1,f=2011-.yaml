@@ -4,6 +4,9 @@ test_cases:
     X5_OUTPUT_IGN_ANG_3: 2.8
   response: 612F105624A4D001C
 - expected_values:
+    X5_OUTPUT_IGN_ANG_3: 9.1
+  response: 612F105624A4D005B
+- expected_values:
     X5_OUTPUT_IGN_ANG_3: 12.5
   response: 612F105624A4D007D
 - expected_values:
@@ -15,3 +18,9 @@ test_cases:
 - expected_values:
     X5_OUTPUT_IGN_ANG_3: 13
   response: 612F105624A4D0082
+- expected_values:
+    X5_OUTPUT_IGN_ANG_3: -2.2
+  response: 612F105624A4DFFEA
+- expected_values:
+    X5_OUTPUT_IGN_ANG_3: -2
+  response: 612F105624A4DFFEC

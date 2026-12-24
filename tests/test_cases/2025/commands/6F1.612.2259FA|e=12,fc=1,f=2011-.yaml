@@ -4,8 +4,17 @@ test_cases:
     X5_ACT_IGN_ANG: 2.25
   response: 612F1046259FA03
 - expected_values:
+    X5_ACT_IGN_ANG: 10.5
+  response: 612F1046259FA0E
+- expected_values:
     X5_ACT_IGN_ANG: 12
   response: 612F1046259FA10
 - expected_values:
     X5_ACT_IGN_ANG: 12.75
   response: 612F1046259FA11
+- expected_values:
+    X5_ACT_IGN_ANG: 28.5
+  response: 612F1046259FA26
+- expected_values:
+    X5_ACT_IGN_ANG: -1.5
+  response: 612F1046259FAFE

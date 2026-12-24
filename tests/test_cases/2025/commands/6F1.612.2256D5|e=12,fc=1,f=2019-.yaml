@@ -1,8 +1,20 @@
 command_id: 6F1.612.2256D5|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
+    X5_V_BEHIND_INJ_IGN: 14.196
+  response: 612F1056256D53774
+- expected_values:
+    X5_V_BEHIND_INJ_IGN: 14.857
+  response: 612F1056256D53A09
+- expected_values:
     X5_V_BEHIND_INJ_IGN: 14.912
   response: 612F1056256D53A40
+- expected_values:
+    X5_V_BEHIND_INJ_IGN: 14.939
+  response: 612F1056256D53A5B
+- expected_values:
+    X5_V_BEHIND_INJ_IGN: 14.967
+  response: 612F1056256D53A77
 - expected_values:
     X5_V_BEHIND_INJ_IGN: 14.995
   response: 612F1056256D53A93

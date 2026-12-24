@@ -1,11 +1,32 @@
 command_id: 6F1.612.22580F|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X5_IAT_12: 30.75
+  response: 612F10462580F69
+- expected_values:
     X5_IAT_12: 33
   response: 612F10462580F6C
 - expected_values:
     X5_IAT_12: 33.75
   response: 612F10462580F6D
 - expected_values:
+    X5_IAT_12: 35.25
+  response: 612F10462580F6F
+- expected_values:
+    X5_IAT_12: 36.75
+  response: 612F10462580F71
+- expected_values:
+    X5_IAT_12: 37.5
+  response: 612F10462580F72
+- expected_values:
     X5_IAT_12: 39
   response: 612F10462580F74
+- expected_values:
+    X5_IAT_12: 39.75
+  response: 612F10462580F75
+- expected_values:
+    X5_IAT_12: 40.5
+  response: 612F10462580F76
+- expected_values:
+    X5_IAT_12: 41.25
+  response: 612F10462580F77

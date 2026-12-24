@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F1100762558F0000
     612F1210654
+- expected_values:
+    X5_OP_HOURS_FUEL: 810.5
+  response: |-
+    612F1100762558F0000
+    612F1210655

@@ -4,5 +4,11 @@ test_cases:
     X5_TGT_V_VVT_POS: 0.1
   response: 612F1056258F60080
 - expected_values:
+    X5_TGT_V_VVT_POS: 0.2
+  response: 612F1056258F60100
+- expected_values:
     X5_TGT_V_VVT_POS: 0.4
   response: 612F1056258F60200
+- expected_values:
+    X5_TGT_V_VVT_POS: 0.5
+  response: 612F1056258F60280

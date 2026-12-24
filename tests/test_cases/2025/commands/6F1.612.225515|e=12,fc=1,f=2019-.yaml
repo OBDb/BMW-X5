@@ -4,8 +4,26 @@ test_cases:
     X5_ENG_T_FIRST_START: 53.96
   response: 612F1056255150CC7
 - expected_values:
+    X5_ENG_T_FIRST_START: 55.86
+  response: 612F1056255150CDA
+- expected_values:
     X5_ENG_T_FIRST_START: 84.26
   response: 612F1056255150DF6
 - expected_values:
     X5_ENG_T_FIRST_START: 84.76
   response: 612F1056255150DFB
+- expected_values:
+    X5_ENG_T_FIRST_START: 91.96
+  response: 612F1056255150E43
+- expected_values:
+    X5_ENG_T_FIRST_START: 103.86
+  response: 612F1056255150EBA
+- expected_values:
+    X5_ENG_T_FIRST_START: 104.06
+  response: 612F1056255150EBC
+- expected_values:
+    X5_ENG_T_FIRST_START: 104.16
+  response: 612F1056255150EBD
+- expected_values:
+    X5_ENG_T_FIRST_START: 104.36
+  response: 612F1056255150EBF

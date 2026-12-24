@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     X5_ACT_SPD: 0
   response: 612F10462560700
+- expected_values:
+    X5_ACT_SPD: 114
+  response: 612F10462560772
+- expected_values:
+    X5_ACT_SPD: 115
+  response: 612F10462560773
+- expected_values:
+    X5_ACT_SPD: 254
+  response: 612F104625607FE

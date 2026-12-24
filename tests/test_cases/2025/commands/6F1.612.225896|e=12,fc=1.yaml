@@ -1,6 +1,12 @@
 command_id: 6F1.612.225896|e=12,fc=1
 test_cases:
 - expected_values:
+    X5_EGT_BEHIND_CAT: 291.15
+  response: 612F105625896160B
+- expected_values:
+    X5_EGT_BEHIND_CAT: 347.85
+  response: 612F1056258961842
+- expected_values:
     X5_EGT_BEHIND_CAT: 370.15
   response: 612F1056258961921
 - expected_values:
@@ -12,3 +18,6 @@ test_cases:
 - expected_values:
     X5_EGT_BEHIND_CAT: 462.65
   response: 612F1056258961CBE
+- expected_values:
+    X5_EGT_BEHIND_CAT: 501.35
+  response: 612F1056258961E41

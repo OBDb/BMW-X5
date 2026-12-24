@@ -4,20 +4,8 @@ test_cases:
     X5_CYL_SPECIFIC_ANGULAR_3: 0.375
   response: 612F105624B520006
 - expected_values:
-    X5_CYL_SPECIFIC_ANGULAR_3: 0.5
-  response: 612F105624B520008
-- expected_values:
-    X5_CYL_SPECIFIC_ANGULAR_3: 1.8125
-  response: 612F105624B52001D
-- expected_values:
-    X5_CYL_SPECIFIC_ANGULAR_3: 2.3125
-  response: 612F105624B520025
-- expected_values:
-    X5_CYL_SPECIFIC_ANGULAR_3: -2.4375
-  response: 612F105624B52FFD9
-- expected_values:
-    X5_CYL_SPECIFIC_ANGULAR_3: -1.75
-  response: 612F105624B52FFE4
+    X5_CYL_SPECIFIC_ANGULAR_3: -7.6875
+  response: 612F105624B52FF85
 - expected_values:
     X5_CYL_SPECIFIC_ANGULAR_3: -0.5625
   response: 612F105624B52FFF7

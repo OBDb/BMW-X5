@@ -10,6 +10,9 @@ test_cases:
     X5_RPM: 713.5
   response: 612F1056248070593
 - expected_values:
+    X5_RPM: 715
+  response: 612F1056248070596
+- expected_values:
     X5_RPM: 715.5
   response: 612F1056248070597
 - expected_values:
@@ -18,3 +21,6 @@ test_cases:
 - expected_values:
     X5_RPM: 718.5
   response: 612F105624807059D
+- expected_values:
+    X5_RPM: 1770.5
+  response: 612F1056248070DD5

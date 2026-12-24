@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     X5_OIL_SUMP_T: 49
   response: 612F10562442501EA
+- expected_values:
+    X5_OIL_SUMP_T: 54
+  response: 612F105624425021C
+- expected_values:
+    X5_OIL_SUMP_T: 63
+  response: 612F1056244250276
+- expected_values:
+    X5_OIL_SUMP_T: 68
+  response: 612F10562442502A8
+- expected_values:
+    X5_OIL_SUMP_T: 81
+  response: 612F105624425032A

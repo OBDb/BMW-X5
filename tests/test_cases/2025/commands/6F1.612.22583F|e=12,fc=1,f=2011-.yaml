@@ -7,6 +7,18 @@ test_cases:
     X5_THROTTLE_VLV_ANG_TGT_ON: 3.13725
   response: 612F10462583F08
 - expected_values:
+    X5_THROTTLE_VLV_ANG_TGT_ON: 3.92157
+  response: 612F10462583F0A
+- expected_values:
+    X5_THROTTLE_VLV_ANG_TGT_ON: 5.09804
+  response: 612F10462583F0D
+- expected_values:
+    X5_THROTTLE_VLV_ANG_TGT_ON: 14.90196
+  response: 612F10462583F26
+- expected_values:
+    X5_THROTTLE_VLV_ANG_TGT_ON: 15.29412
+  response: 612F10462583F27
+- expected_values:
     X5_THROTTLE_VLV_ANG_TGT_ON: 17.64706
   response: 612F10462583F2D
 - expected_values:

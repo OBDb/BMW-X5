@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     X5_MIN_ENG_T_REACHED: 53.96
   response: 612F1056255170CC7
+- expected_values:
+    X5_MIN_ENG_T_REACHED: 55.86
+  response: 612F1056255170CDA
+- expected_values:
+    X5_MIN_ENG_T_REACHED: 90.16
+  response: 612F1056255170E31
+- expected_values:
+    X5_MIN_ENG_T_REACHED: 102.56
+  response: 612F1056255170EAD

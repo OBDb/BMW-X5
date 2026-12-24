@@ -25,3 +25,13 @@ test_cases:
   response: |-
     612F1100762550E0696
     612F121E6BC
+- expected_values:
+    X5_INJ_CNT_CURRENT: 110560774
+  response: |-
+    612F1100762550E0697
+    612F1210606
+- expected_values:
+    X5_INJ_CNT_CURRENT: 110581899
+  response: |-
+    612F1100762550E0697
+    612F121588B

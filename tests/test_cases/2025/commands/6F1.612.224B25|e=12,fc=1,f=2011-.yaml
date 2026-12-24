@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X5_MIS_DETECTION_CNT_3: 0
   response: 612F105624B250000
+- expected_values:
+    X5_MIS_DETECTION_CNT_3: 1
+  response: 612F105624B250001

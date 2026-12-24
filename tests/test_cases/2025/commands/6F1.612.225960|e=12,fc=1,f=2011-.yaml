@@ -10,5 +10,11 @@ test_cases:
     X5_INT_VLV_LIFT: 0.354
   response: 612F1056259600162
 - expected_values:
+    X5_INT_VLV_LIFT: 0.431
+  response: 612F10562596001AF
+- expected_values:
+    X5_INT_VLV_LIFT: 2.194
+  response: 612F1056259600892
+- expected_values:
     X5_INT_VLV_LIFT: 8.822
   response: 612F1056259602276

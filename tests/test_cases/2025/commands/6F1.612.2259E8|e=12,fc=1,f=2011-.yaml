@@ -4,17 +4,11 @@ test_cases:
     X5_RAIL_P_SENS_V_MEAN: 2.10327
   response: 612F1056259E81AEC
 - expected_values:
-    X5_RAIL_P_SENS_V_MEAN: 2.11426
-  response: 612F1056259E81B10
-- expected_values:
-    X5_RAIL_P_SENS_V_MEAN: 2.11914
-  response: 612F1056259E81B20
-- expected_values:
-    X5_RAIL_P_SENS_V_MEAN: 2.23755
-  response: 612F1056259E81CA4
-- expected_values:
     X5_RAIL_P_SENS_V_MEAN: 2.2644
   response: 612F1056259E81CFC
 - expected_values:
-    X5_RAIL_P_SENS_V_MEAN: 2.28394
-  response: 612F1056259E81D3C
+    X5_RAIL_P_SENS_V_MEAN: 2.26685
+  response: 612F1056259E81D04
+- expected_values:
+    X5_RAIL_P_SENS_V_MEAN: 3.302
+  response: 612F1056259E82A44

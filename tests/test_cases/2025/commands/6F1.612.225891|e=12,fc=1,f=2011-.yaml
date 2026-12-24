@@ -4,6 +4,12 @@ test_cases:
     X5_CLU_MOTOR_TQ_ACT: 0
   response: 612F1056258910000
 - expected_values:
+    X5_CLU_MOTOR_TQ_ACT: 29.5
+  response: 612F105625891003B
+- expected_values:
+    X5_CLU_MOTOR_TQ_ACT: -51.5
+  response: 612F105625891FF99
+- expected_values:
     X5_CLU_MOTOR_TQ_ACT: -5.5
   response: 612F105625891FFF5
 - expected_values:

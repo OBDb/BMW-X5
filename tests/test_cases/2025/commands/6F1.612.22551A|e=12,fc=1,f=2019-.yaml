@@ -4,8 +4,20 @@ test_cases:
     X5_MODEL_CALC_MAX_IAT: 72.56
   response: 612F10562551A0D81
 - expected_values:
+    X5_MODEL_CALC_MAX_IAT: 72.76
+  response: 612F10562551A0D83
+- expected_values:
     X5_MODEL_CALC_MAX_IAT: 74.56
   response: 612F10562551A0D95
 - expected_values:
     X5_MODEL_CALC_MAX_IAT: 79.16
   response: 612F10562551A0DC3
+- expected_values:
+    X5_MODEL_CALC_MAX_IAT: 82.26
+  response: 612F10562551A0DE2
+- expected_values:
+    X5_MODEL_CALC_MAX_IAT: 86.96
+  response: 612F10562551A0E11
+- expected_values:
+    X5_MODEL_CALC_MAX_IAT: 87.16
+  response: 612F10562551A0E13
