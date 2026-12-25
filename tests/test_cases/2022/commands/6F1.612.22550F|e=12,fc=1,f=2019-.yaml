@@ -1,0 +1,27 @@
+command_id: 6F1.612.22550F|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_SHUTDOWN_TIME_32_BIT: 39
+  response: |-
+    612F1100762550F0000
+    612F1210027FFFFFFFF
+- expected_values:
+    X5_SHUTDOWN_TIME_32_BIT: 554
+  response: |-
+    612F1100762550F0000
+    612F121022AFFFFFFFF
+- expected_values:
+    X5_SHUTDOWN_TIME_32_BIT: 835
+  response: |-
+    612F1100762550F0000
+    612F1210343FFFFFFFF
+- expected_values:
+    X5_SHUTDOWN_TIME_32_BIT: 146137
+  response: |-
+    612F1100762550F0002
+    612F1213AD9FFFFFFFF
+- expected_values:
+    X5_SHUTDOWN_TIME_32_BIT: 146160
+  response: |-
+    612F1100762550F0002
+    612F1213AF0FFFFFFFF

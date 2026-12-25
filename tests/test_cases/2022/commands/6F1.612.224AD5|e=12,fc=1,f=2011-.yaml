@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AD5|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_FUEL_T: 12
+  response: 612F104624AD550
+- expected_values:
+    X5_FUEL_T: 12.75
+  response: 612F104624AD551
+- expected_values:
+    X5_FUEL_T: 14.25
+  response: 612F104624AD553
+- expected_values:
+    X5_FUEL_T: 16.5
+  response: 612F104624AD556

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225513|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_AAT_UNFILTERED: 12.5
+  response: 612F10462551369
+- expected_values:
+    X5_AAT_UNFILTERED: 13
+  response: 612F1046255136A
+- expected_values:
+    X5_AAT_UNFILTERED: 14
+  response: 612F1046255136C

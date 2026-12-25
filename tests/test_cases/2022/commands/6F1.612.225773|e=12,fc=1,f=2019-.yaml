@@ -1,0 +1,5 @@
+command_id: 6F1.612.225773|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ASH_INFLUENCE: 0.027
+  response: 612F105625773001B

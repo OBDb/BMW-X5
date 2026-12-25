@@ -1,0 +1,11 @@
+command_id: 6F1.612.22579B|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_T_PF_BANK_1: 38.26
+  response: 612F10562579B0C2A
+- expected_values:
+    X5_T_PF_BANK_1: 40.66
+  response: 612F10562579B0C42
+- expected_values:
+    X5_T_PF_BANK_1: 48.56
+  response: 612F10562579B0C91

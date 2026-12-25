@@ -1,0 +1,17 @@
+command_id: 6F1.612.224A38|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_NORM_KNOCK_CTRL_2: 0.06655
+  response: |-
+    612F11007624A380001
+    612F12154C5FFFFFFFF
+- expected_values:
+    X5_NORM_KNOCK_CTRL_2: 0.13748
+  response: |-
+    612F11007624A380002
+    612F121BFF4FFFFFFFF
+- expected_values:
+    X5_NORM_KNOCK_CTRL_2: 0.24999
+  response: |-
+    612F11007624A380005
+    612F1210000FFFFFFFF

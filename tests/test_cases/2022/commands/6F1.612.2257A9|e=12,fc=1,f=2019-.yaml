@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257A9|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_RAW_P_GPF_P_SENS: 0.4
+  response: 612F1056257A90004
+- expected_values:
+    X5_RAW_P_GPF_P_SENS: -0.6
+  response: 612F1056257A9FFFA
+- expected_values:
+    X5_RAW_P_GPF_P_SENS: -0.4
+  response: 612F1056257A9FFFC

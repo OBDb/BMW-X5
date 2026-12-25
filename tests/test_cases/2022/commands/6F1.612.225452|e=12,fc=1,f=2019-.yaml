@@ -1,0 +1,5 @@
+command_id: 6F1.612.225452|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_OIL_LEVEL_MIN: 79.98047
+  response: 612F1056254520111

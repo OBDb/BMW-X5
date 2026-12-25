@@ -1,0 +1,5 @@
+command_id: 6F1.612.22547C|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_48V_BAT_CURRENT: 819
+  response: 612F10562547CFFFF

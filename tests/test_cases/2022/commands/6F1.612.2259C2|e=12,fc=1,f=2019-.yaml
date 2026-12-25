@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259C2|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ANG_CORR_CNT_ON_VVT_T: 6
+  response: 612F1046259C206

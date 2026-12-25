@@ -1,0 +1,11 @@
+command_id: 6F1.612.225516|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_MAX_ENG_T_REACHED: 12.36
+  response: 612F1056255160B27
+- expected_values:
+    X5_MAX_ENG_T_REACHED: 21.86
+  response: 612F1056255160B86
+- expected_values:
+    X5_MAX_ENG_T_REACHED: -3549
+  response: 612F1056255168000
