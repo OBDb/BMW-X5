@@ -1,0 +1,8 @@
+command_id: 6F1.612.224206|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_MASS_FLOW_THROUGH_1: 0
+  response: 612F1056242060000
+- expected_values:
+    X5_MASS_FLOW_THROUGH_1: 5.875
+  response: 612F10562420600BC

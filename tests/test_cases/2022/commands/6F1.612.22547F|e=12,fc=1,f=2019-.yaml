@@ -1,0 +1,5 @@
+command_id: 6F1.612.22547F|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_GEN: 0
+  response: 612F10562547F0000

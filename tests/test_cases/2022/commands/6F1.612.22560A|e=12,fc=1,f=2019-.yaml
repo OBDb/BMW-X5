@@ -1,0 +1,11 @@
+command_id: 6F1.612.22560A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_T_ON_ELECTRONICS: 13
+  response: 612F10562560A003F
+- expected_values:
+    X5_T_ON_ELECTRONICS: 19
+  response: 612F10562560A0045
+- expected_values:
+    X5_T_ON_ELECTRONICS: 20
+  response: 612F10562560A0046

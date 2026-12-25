@@ -1,0 +1,17 @@
+command_id: 6F1.612.22562D|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_BASIC_ELECTRICAL: 41
+  response: 612F10562562D0029
+- expected_values:
+    X5_BASIC_ELECTRICAL: 42
+  response: 612F10562562D002A
+- expected_values:
+    X5_BASIC_ELECTRICAL: 56
+  response: 612F10562562D0038
+- expected_values:
+    X5_BASIC_ELECTRICAL: 61
+  response: 612F10562562D003D
+- expected_values:
+    X5_BASIC_ELECTRICAL: 80
+  response: 612F10562562D0050

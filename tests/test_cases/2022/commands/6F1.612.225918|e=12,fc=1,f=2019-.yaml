@@ -1,0 +1,8 @@
+command_id: 6F1.612.225918|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_UTILIZATION_V_CONV: 18
+  response: 612F10462591824
+- expected_values:
+    X5_UTILIZATION_V_CONV: 25.5
+  response: 612F10462591833

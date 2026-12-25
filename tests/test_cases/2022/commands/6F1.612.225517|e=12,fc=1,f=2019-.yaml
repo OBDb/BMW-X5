@@ -1,0 +1,8 @@
+command_id: 6F1.612.225517|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_MIN_ENG_T_REACHED: 12.16
+  response: 612F1056255170B25
+- expected_values:
+    X5_MIN_ENG_T_REACHED: 3003
+  response: 612F1056255177FFF

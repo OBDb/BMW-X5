@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257A1|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_TGT_AIR_MASS_FLOW: 2
+  response: 612F1056257A10014
+- expected_values:
+    X5_TGT_AIR_MASS_FLOW: 2.1
+  response: 612F1056257A10015
+- expected_values:
+    X5_TGT_AIR_MASS_FLOW: 51.6
+  response: 612F1056257A10204

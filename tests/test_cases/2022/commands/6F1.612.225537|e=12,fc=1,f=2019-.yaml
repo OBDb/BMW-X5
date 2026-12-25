@@ -1,0 +1,8 @@
+command_id: 6F1.612.225537|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ELEC_MOTOR_SPD: 0
+  response: 612F1056255372710
+- expected_values:
+    X5_ELEC_MOTOR_SPD: 981.5
+  response: 612F1056255372EBB

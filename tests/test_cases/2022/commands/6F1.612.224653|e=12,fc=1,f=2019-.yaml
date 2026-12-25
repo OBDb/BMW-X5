@@ -1,0 +1,17 @@
+command_id: 6F1.612.224653|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_SENS_V_ELEC: 0
+  response: 612F1056246530000
+- expected_values:
+    X5_SENS_V_ELEC: 1.27075
+  response: 612F1056246530411
+- expected_values:
+    X5_SENS_V_ELEC: 2.39868
+  response: 612F10562465307AD
+- expected_values:
+    X5_SENS_V_ELEC: 2.44751
+  response: 612F10562465307D5
+- expected_values:
+    X5_SENS_V_ELEC: 2.44873
+  response: 612F10562465307D6

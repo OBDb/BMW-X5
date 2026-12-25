@@ -1,0 +1,12 @@
+command_id: 6F1.612.224403|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 5944.00244
+  response: |-
+    612F1100762440302E7
+    612F1210014FFFFFFFF
+- expected_values:
+    X5_FUEL_CONS_SINCE_LAST: 5944.09277
+  response: |-
+    612F1100762440302E7
+    612F12102F8FFFFFFFF

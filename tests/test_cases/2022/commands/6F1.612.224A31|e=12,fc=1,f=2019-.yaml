@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A31|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_UNEVEN_RUNNING_CYL_2_12: 4
+  response: 612F105624A310040
+- expected_values:
+    X5_UNEVEN_RUNNING_CYL_2_12: -16.3125
+  response: 612F105624A31FEFB
+- expected_values:
+    X5_UNEVEN_RUNNING_CYL_2_12: -0.0625
+  response: 612F105624A31FFFF

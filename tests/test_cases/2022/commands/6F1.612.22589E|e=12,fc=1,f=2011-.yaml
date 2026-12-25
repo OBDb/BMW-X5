@@ -1,0 +1,5 @@
+command_id: 6F1.612.22589E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_TGT_ECCENTRIC_ANG_VVT: 7
+  response: 612F10562589E0046

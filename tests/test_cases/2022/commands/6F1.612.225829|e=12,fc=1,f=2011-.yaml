@@ -1,0 +1,8 @@
+command_id: 6F1.612.225829|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_NORM_HEATING_OUTPUT: 0.44
+  response: 612F1046258292C
+- expected_values:
+    X5_NORM_HEATING_OUTPUT: 0.48
+  response: 612F10462582930
