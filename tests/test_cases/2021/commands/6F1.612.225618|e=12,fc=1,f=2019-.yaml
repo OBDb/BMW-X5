@@ -1,0 +1,11 @@
+command_id: 6F1.612.225618|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_FILTERED_FUEL_FLOW: 14.27
+  response: 612F1056256180593
+- expected_values:
+    X5_FILTERED_FUEL_FLOW: 15
+  response: 612F10562561805DC
+- expected_values:
+    X5_FILTERED_FUEL_FLOW: 15.27
+  response: 612F10562561805F7

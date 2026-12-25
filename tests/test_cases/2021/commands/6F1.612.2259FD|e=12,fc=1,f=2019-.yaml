@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259FD|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_TGT_IGN_ANG_TQ: 19.5
+  response: 612F1046259FD1A
+- expected_values:
+    X5_TGT_IGN_ANG_TQ: 28.5
+  response: 612F1046259FD26
+- expected_values:
+    X5_TGT_IGN_ANG_TQ: -9.75
+  response: 612F1046259FDF3

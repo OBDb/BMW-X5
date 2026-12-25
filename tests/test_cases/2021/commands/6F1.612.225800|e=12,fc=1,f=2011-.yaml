@@ -1,0 +1,5 @@
+command_id: 6F1.612.225800|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_TIME_CNT_END_START: 1884.5
+  response: 612F105625800499D

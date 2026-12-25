@@ -1,0 +1,14 @@
+command_id: 6F1.612.224B53|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_CYL_SPECIFIC_ANGULAR_4: 6.5625
+  response: 612F105624B530069
+- expected_values:
+    X5_CYL_SPECIFIC_ANGULAR_4: -6.3125
+  response: 612F105624B53FF9B
+- expected_values:
+    X5_CYL_SPECIFIC_ANGULAR_4: -3.1875
+  response: 612F105624B53FFCD
+- expected_values:
+    X5_CYL_SPECIFIC_ANGULAR_4: -1.4375
+  response: 612F105624B53FFE9

@@ -1,0 +1,14 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    X5_PEDAL_POS: 29.13818
+  response: 612F10562480B0953
+- expected_values:
+    X5_PEDAL_POS: 32.77588
+  response: 612F10562480B0A7D
+- expected_values:
+    X5_PEDAL_POS: 39.56299
+  response: 612F10562480B0CA9
+- expected_values:
+    X5_PEDAL_POS: 43.20068
+  response: 612F10562480B0DD3

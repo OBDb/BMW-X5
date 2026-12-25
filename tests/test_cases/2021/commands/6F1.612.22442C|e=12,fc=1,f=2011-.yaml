@@ -1,0 +1,14 @@
+command_id: 6F1.612.22442C|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_RAW_OIL_LEVEL: 58
+  response: 612F10462442C3A
+- expected_values:
+    X5_RAW_OIL_LEVEL: 63
+  response: 612F10462442C3F
+- expected_values:
+    X5_RAW_OIL_LEVEL: 64
+  response: 612F10462442C40
+- expected_values:
+    X5_RAW_OIL_LEVEL: 65
+  response: 612F10462442C41

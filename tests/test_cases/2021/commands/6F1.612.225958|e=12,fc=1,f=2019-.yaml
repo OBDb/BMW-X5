@@ -1,0 +1,11 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_COMPONENT_T_RAW: 112.76
+  response: 612F1056259580F13
+- expected_values:
+    X5_COMPONENT_T_RAW: 116.36
+  response: 612F1056259580F37
+- expected_values:
+    X5_COMPONENT_T_RAW: 117.16
+  response: 612F1056259580F3F

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225818|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_AIR_MASS_FLOW_12: 72
+  response: 612F10462581812
+- expected_values:
+    X5_AIR_MASS_FLOW_12: 92
+  response: 612F10462581817
+- expected_values:
+    X5_AIR_MASS_FLOW_12: 128
+  response: 612F10462581820

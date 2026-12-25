@@ -1,0 +1,14 @@
+command_id: 6F1.612.22551A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_MODEL_CALC_MAX_IAT: 83.16
+  response: 612F10562551A0DEB
+- expected_values:
+    X5_MODEL_CALC_MAX_IAT: 83.26
+  response: 612F10562551A0DEC
+- expected_values:
+    X5_MODEL_CALC_MAX_IAT: 85.06
+  response: 612F10562551A0DFE
+- expected_values:
+    X5_MODEL_CALC_MAX_IAT: 85.36
+  response: 612F10562551A0E01

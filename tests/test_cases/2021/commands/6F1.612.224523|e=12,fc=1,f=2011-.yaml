@@ -1,0 +1,14 @@
+command_id: 6F1.612.224523|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_1: 8.41299
+  response: 612F105624523018D
+- expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_1: 17.73721
+  response: 612F1056245230345
+- expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_1: 18.45771
+  response: 612F1056245230367
+- expected_values:
+    X5_HOMOGENEOUS_FUEL_TGT_1: 29.56201
+  response: 612F1056245230573

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22580E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_FIRING_ANG_CYL_1: 14.25
+  response: 612F10462580E13
+- expected_values:
+    X5_FIRING_ANG_CYL_1: 19.5
+  response: 612F10462580E1A
+- expected_values:
+    X5_FIRING_ANG_CYL_1: 29.25
+  response: 612F10462580E27

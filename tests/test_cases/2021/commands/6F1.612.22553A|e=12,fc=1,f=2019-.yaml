@@ -1,0 +1,14 @@
+command_id: 6F1.612.22553A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: 0
+  response: 612F10562553A0000
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: -0.664
+  response: 612F10562553AFD68
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: -0.404
+  response: 612F10562553AFE6C
+- expected_values:
+    X5_ACCEL_PRIMARY_AXIS: -0.239
+  response: 612F10562553AFF11

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22584D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_MASS_FLOW_TANK: 0
+  response: 612F10562584D0000
+- expected_values:
+    X5_MASS_FLOW_TANK: 2.59141
+  response: 612F10562584D19EA
+- expected_values:
+    X5_MASS_FLOW_TANK: 2.68789
+  response: 612F10562584D1AE1

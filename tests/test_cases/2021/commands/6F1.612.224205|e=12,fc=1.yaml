@@ -1,0 +1,26 @@
+command_id: 6F1.612.224205|e=12,fc=1
+test_cases:
+- expected_values:
+    X5_BOOST_P: 100.65625
+  response: 612F1056242053254
+- expected_values:
+    X5_BOOST_P: 100.67969
+  response: 612F1056242053257
+- expected_values:
+    X5_BOOST_P: 104.07812
+  response: 612F105624205340A
+- expected_values:
+    X5_BOOST_P: 105.10156
+  response: 612F105624205348D
+- expected_values:
+    X5_BOOST_P: 106.75
+  response: 612F1056242053560
+- expected_values:
+    X5_BOOST_P: 112.10938
+  response: 612F105624205380E
+- expected_values:
+    X5_BOOST_P: 125.91406
+  response: 612F1056242053EF5
+- expected_values:
+    X5_BOOST_P: 130.14844
+  response: 612F1056242054113
