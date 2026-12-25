@@ -1,0 +1,11 @@
+command_id: 6F1.612.225700|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_DES_TRANS_INPUT_TQ: 21
+  response: 612F10562570000D2
+- expected_values:
+    X5_DES_TRANS_INPUT_TQ: 100.6
+  response: 612F10562570003EE
+- expected_values:
+    X5_DES_TRANS_INPUT_TQ: -8.2
+  response: 612F105625700FFAE

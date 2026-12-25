@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258AD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP: 63.5
+  response: 612F1056258AD027B
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP: 80.3
+  response: 612F1056258AD0323
+- expected_values:
+    X5_OXYGEN_STORAGE_CAP: 80.9
+  response: 612F1056258AD0329

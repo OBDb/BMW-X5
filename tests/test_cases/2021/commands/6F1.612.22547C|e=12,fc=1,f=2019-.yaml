@@ -1,0 +1,14 @@
+command_id: 6F1.612.22547C|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_48V_BAT_CURRENT: -213.2
+  response: 612F10562547C5EAE
+- expected_values:
+    X5_48V_BAT_CURRENT: -119.1
+  response: 612F10562547C6D62
+- expected_values:
+    X5_48V_BAT_CURRENT: 19.925
+  response: 612F10562547C831B
+- expected_values:
+    X5_48V_BAT_CURRENT: 20.525
+  response: 612F10562547C8333

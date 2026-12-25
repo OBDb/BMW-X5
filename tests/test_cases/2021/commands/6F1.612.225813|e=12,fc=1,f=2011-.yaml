@@ -1,0 +1,11 @@
+command_id: 6F1.612.225813|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_REL_AIR_FILLING: 27.75
+  response: 612F10462581325
+- expected_values:
+    X5_REL_AIR_FILLING: 34.5
+  response: 612F1046258132E
+- expected_values:
+    X5_REL_AIR_FILLING: 55.5
+  response: 612F1046258134A

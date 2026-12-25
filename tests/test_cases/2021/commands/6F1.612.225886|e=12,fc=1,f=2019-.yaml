@@ -1,0 +1,17 @@
+command_id: 6F1.612.225886|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.06757
+  response: |-
+    612F110076258860001
+    612F12159F6FFFFFFFF
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.11519
+  response: |-
+    612F110076258860002
+    612F1214DCEFFFFFFFF
+- expected_values:
+    X5_KNOCK_V_CYL_3: 0.11865
+  response: |-
+    612F110076258860002
+    612F1215F87FFFFFFFF

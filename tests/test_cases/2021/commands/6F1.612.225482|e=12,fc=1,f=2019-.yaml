@@ -1,0 +1,14 @@
+command_id: 6F1.612.225482|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_DCHG_POWER: 9315
+  response: 612F1056254822463
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_DCHG_POWER: 9549
+  response: 612F105625482254D
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_DCHG_POWER: 9987
+  response: 612F1056254822703
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_DCHG_POWER: 10162
+  response: 612F10562548227B2

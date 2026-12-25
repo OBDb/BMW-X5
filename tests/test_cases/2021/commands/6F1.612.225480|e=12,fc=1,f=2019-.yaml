@@ -1,0 +1,14 @@
+command_id: 6F1.612.225480|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_V: 41.2
+  response: 612F105625480019C
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_V: 43.4
+  response: 612F10562548001B2
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_V: 43.5
+  response: 612F10562548001B3
+- expected_values:
+    X5_48V_ON_BOARD_NETWORK_V: 47
+  response: 612F10562548001D6

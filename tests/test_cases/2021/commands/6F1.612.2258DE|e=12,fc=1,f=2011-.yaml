@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DE|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_V_P_SENS_BEFORE: 1.14258
+  response: 612F1056258DE00EA
+- expected_values:
+    X5_V_P_SENS_BEFORE: 1.14746
+  response: 612F1056258DE00EB
+- expected_values:
+    X5_V_P_SENS_BEFORE: 1.43555
+  response: 612F1056258DE0126

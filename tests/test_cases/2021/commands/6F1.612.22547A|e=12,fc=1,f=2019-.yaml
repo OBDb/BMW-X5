@@ -1,0 +1,14 @@
+command_id: 6F1.612.22547A|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_48V_BAT_ST_CHG: 47
+  response: 612F10462547A5E
+- expected_values:
+    X5_48V_BAT_ST_CHG: 48
+  response: 612F10462547A60
+- expected_values:
+    X5_48V_BAT_ST_CHG: 50
+  response: 612F10462547A64
+- expected_values:
+    X5_48V_BAT_ST_CHG: 53.5
+  response: 612F10462547A6B

@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257A0|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_REFERENCE_TQ_MIS: 8.51746
+  response: 612F1056257A015CE
+- expected_values:
+    X5_REFERENCE_TQ_MIS: 10.83374
+  response: 612F1056257A01BBC
+- expected_values:
+    X5_REFERENCE_TQ_MIS: 23.85559
+  response: 612F1056257A03D12

@@ -1,0 +1,14 @@
+command_id: 6F1.612.224423|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_OIL_P_REGULATOR_D: 0.00992
+  response: 612F1056244230145
+- expected_values:
+    X5_OIL_P_REGULATOR_D: -0.00571
+  response: 612F105624423FF45
+- expected_values:
+    X5_OIL_P_REGULATOR_D: -0.00415
+  response: 612F105624423FF78
+- expected_values:
+    X5_OIL_P_REGULATOR_D: -0.00098
+  response: 612F105624423FFE0

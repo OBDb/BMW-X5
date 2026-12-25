@@ -1,0 +1,8 @@
+command_id: 6F1.612.22581E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X5_IAT_LINEAR_CONVERTED: 33.75
+  response: 612F10462581E6D
+- expected_values:
+    X5_IAT_LINEAR_CONVERTED: 35.25
+  response: 612F10462581E6F

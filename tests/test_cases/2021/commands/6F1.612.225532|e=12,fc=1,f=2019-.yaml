@@ -1,0 +1,14 @@
+command_id: 6F1.612.225532|e=12,fc=1,f=2019-
+test_cases:
+- expected_values:
+    X5_LINEAR_ACCEL: 0.062
+  response: 612F105625532003E
+- expected_values:
+    X5_LINEAR_ACCEL: 0.198
+  response: 612F10562553200C6
+- expected_values:
+    X5_LINEAR_ACCEL: -0.588
+  response: 612F105625532FDB4
+- expected_values:
+    X5_LINEAR_ACCEL: -0.348
+  response: 612F105625532FEA4
