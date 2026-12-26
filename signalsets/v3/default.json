@@ -188,7 +188,7 @@
   "signals": [
     {"id": "X5_RAW_OIL_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "millimeters" }, "name": "Raw value oil level"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "442F"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "from": 2023 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "442F"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "years": [2023], "from": 2025 },
   "signals": [
     {"id": "X5_ENG_OIL_LEVEL_ABOVE_MIN", "path": "Engine", "fmt": { "len": 8, "max": 2.55, "div": 100, "unit": "liters" }, "name": "Engine oil level above minimum"}
   ]},
