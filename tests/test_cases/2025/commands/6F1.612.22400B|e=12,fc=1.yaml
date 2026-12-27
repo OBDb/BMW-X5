@@ -11,6 +11,12 @@ test_cases:
   response: |-
     612F1100F62400B003C
     612F12106C70000008D
+    612F122FFF40008
+- expected_values:
+    X5_LAMBDA: 0
+  response: |-
+    612F1100F62400B003C
+    612F12106C70000008D
     612F122FFFF0008
 - expected_values:
     X5_LAMBDA: 0
@@ -33,9 +39,9 @@ test_cases:
 - expected_values:
     X5_LAMBDA: 0
   response: |-
-    612F1100F62400B00C1
+    612F1100F62400B00BF
     612F12100BF00000094
-    612F122F9EE0008
+    612F122F9EB0008
 - expected_values:
     X5_LAMBDA: 0.77
   response: |-
