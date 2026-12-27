@@ -88,7 +88,7 @@
   "signals": [
     {"id": "X5_MASS_FLOW_THROUGH_1", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilogramsPerHour" }, "name": "Mass flow through throttle valve, bank 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4300"}, "freq": 5, "filter": { "from": 2011, "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4300"}, "freq": 5, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_ECT", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Coolant temperature"}
   ]},
@@ -512,7 +512,7 @@
   "signals": [
     {"id": "X5_INT_MAP_MEAS", "path": "Engine", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure, measured"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A31"}, "freq": 1, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A31"}, "freq": 1, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_UNEVEN_RUNNING_CYL_2", "path": "Engine", "fmt": { "len": 16, "max": 206, "min": -207, "mul": 207, "div": 32768, "sign": true, "unit": "scalar" }, "name": "Uneven running cylinder 2"}
   ]},
@@ -520,7 +520,7 @@
   "signals": [
     {"id": "X5_UNEVEN_RUNNING_CYL_2_12", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2048, "div": 16, "sign": true, "unit": "scalar" }, "name": "Uneven running, cylinder 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A33"}, "freq": 1, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A33"}, "freq": 1, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_UNEVEN_RUNNING_CYL_4", "path": "Engine", "fmt": { "len": 16, "max": 206, "min": -207, "mul": 207, "div": 32768, "sign": true, "unit": "scalar" }, "name": "Uneven running cylinder 4"}
   ]},
@@ -532,7 +532,7 @@
   "signals": [
     {"id": "X5_NORM_REFERENCE_LEVEL_1", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Normalized reference level knock control cylinder 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A38"}, "freq": 1, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A38"}, "freq": 1, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_NORM_REFERENCE_LEVEL_2", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Normalized reference level knock control cylinder 2"}
   ]},
@@ -544,7 +544,7 @@
   "signals": [
     {"id": "X5_NORM_REFERENCE_LEVEL_3", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Normalized reference level knock control cylinder 3"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A3A"}, "freq": 1, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A3A"}, "freq": 1, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_NORM_REFERENCE_LEVEL_4", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Normalized reference level knock control cylinder 4"}
   ]},
@@ -1700,7 +1700,7 @@
   "signals": [
     {"id": "X5_REL_FUEL_MASS", "path": "Engine", "fmt": { "len": 16, "max": 3071, "mul": 3, "div": 64, "unit": "percent" }, "name": "Relative fuel mass"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57E3"}, "freq": 30, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "57E3"}, "freq": 30, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_TIME_SINCE_LAST", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Time since the last refueling"}
   ]},
@@ -2120,7 +2120,7 @@
   "signals": [
     {"id": "X5_V_KNOCK_CYL_2", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 13107, "unit": "volts" }, "name": "Voltage knock value cylinder 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5895"}, "freq": 1, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5895"}, "freq": 1, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_V_KNOCK_CYL_5", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 13107, "unit": "volts" }, "name": "Voltage knock value cylinder 5"}
   ]},
@@ -2228,7 +2228,7 @@
   "signals": [
     {"id": "X5_V_BEHIND_VVT_MOTOR", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Voltage behind VVT motor relay"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58D1"}, "freq": 5, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2018 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "58D1"}, "freq": 5, "filter": { "from": 2011, "to": 2018 },
   "signals": [
     {"id": "X5_ENG_T_SWITCHED_OFF", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine temperature when switched off"}
   ]},
