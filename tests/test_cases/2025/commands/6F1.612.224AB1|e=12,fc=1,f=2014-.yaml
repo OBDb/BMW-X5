@@ -4,8 +4,8 @@ test_cases:
     X5_VSS2: 0
   response: 612F105624AB10000
 - expected_values:
-    X5_VSS2: 71.67
-  response: 612F105624AB11BFF
+    X5_VSS2: 53.75
+  response: 612F105624AB114FF
 - expected_values:
     X5_VSS2: 128.17
   response: 612F105624AB13211

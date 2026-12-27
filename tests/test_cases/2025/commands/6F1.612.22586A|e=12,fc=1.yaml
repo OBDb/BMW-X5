@@ -4,5 +4,5 @@ test_cases:
     X5_BATTERY_V: 12.34
   response: 612F10562586A0269
 - expected_values:
-    X5_BATTERY_V: 15.04
-  response: 612F10562586A02F0
+    X5_BATTERY_V: 15.1
+  response: 612F10562586A02F3
