@@ -1,14 +1,14 @@
 command_id: 6F1.612.224205|e=12,fc=1
 test_cases:
 - expected_values:
-    X5_BOOST_P: 98.96094
-  response: 612F105624205317B
+    X5_BOOST_P: 97.71094
+  response: 612F10562420530DB
 - expected_values:
-    X5_BOOST_P: 99.98438
-  response: 612F10562420531FE
+    X5_BOOST_P: 99.99219
+  response: 612F10562420531FF
 - expected_values:
     X5_BOOST_P: 102.00781
   response: 612F1056242053301
 - expected_values:
-    X5_BOOST_P: 160.69531
-  response: 612F1056242055059
+    X5_BOOST_P: 171.17188
+  response: 612F1056242055596
