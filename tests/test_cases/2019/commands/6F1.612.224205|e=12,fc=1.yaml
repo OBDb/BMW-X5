@@ -4,11 +4,11 @@ test_cases:
     X5_BOOST_P: 100.52344
   response: 612F1056242053243
 - expected_values:
-    X5_BOOST_P: 121.97656
-  response: 612F1056242053CFD
+    X5_BOOST_P: 123.99219
+  response: 612F1056242053DFF
 - expected_values:
     X5_BOOST_P: 124
   response: 612F1056242053E00
 - expected_values:
-    X5_BOOST_P: 146.05469
-  response: 612F1056242054907
+    X5_BOOST_P: 174.27344
+  response: 612F1056242055723
