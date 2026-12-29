@@ -55,11 +55,11 @@ test_cases:
     612F12100E0000F0094
     612F122FA0E0008
 - expected_values:
-    X5_LAMBDA: 0
+    X5_LAMBDA: 0.51
   response: |-
     612F1100F62400B00FF
-    612F12100FF00000095
-    612F122FA380008
+    612F12100FE00330094
+    612F122FA2D0008
 - expected_values:
     X5_LAMBDA: 0
   response: |-
