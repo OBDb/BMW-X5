@@ -13,6 +13,10 @@ test_cases:
 - expected_values:
     X5_GEAR: DRIVE
     X5_GEAR_SHIFT: DRIVE
+  response: 618F10562DA2E0403
+- expected_values:
+    X5_GEAR: DRIVE
+    X5_GEAR_SHIFT: DRIVE
   response: 618F10562DA2E0503
 - expected_values:
     X5_GEAR: DRIVE
