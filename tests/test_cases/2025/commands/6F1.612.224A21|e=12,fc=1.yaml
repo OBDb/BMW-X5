@@ -4,8 +4,8 @@ test_cases:
     X5_COOLANT_FILT: 14.65
   response: 612F105624A210B3E
 - expected_values:
-    X5_COOLANT_FILT: 85.15
-  response: 612F105624A210DFF
+    X5_COOLANT_FILT: 59.55
+  response: 612F105624A210CFF
 - expected_values:
     X5_COOLANT_FILT: 85.25
   response: 612F105624A210E00
